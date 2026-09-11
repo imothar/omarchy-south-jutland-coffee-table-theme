@@ -6,7 +6,7 @@ A warm dark Omarchy theme inspired by the traditional Sønderjysk kaffebord — 
 
 ## Preview
 
-The preview is derived from the bundled winter kaffebord wallpaper and represents the theme's intended warm interior/cold outdoor contrast.
+The preview is derived from the flagship winter kaffebord wallpaper and represents the theme's intended warm interior/cold outdoor contrast.
 
 ## Concept
 
@@ -16,9 +16,19 @@ Deep espresso and chocolate surfaces frame warm linen text. Pastry caramel is th
 
 The core palette pairs espresso and chocolate backgrounds with linen foregrounds, caramel/pastry gold accents, restrained berry red, and muted sage, porcelain and warm-brown supporting tones.
 
-## Wallpaper
+## Wallpapers
 
-The bundled primary wallpaper is `backgrounds/0-sonderjysk-kagebord-winter.png`: an AI-generated original created specifically for this theme, depicting a winter kaffebord indoors. It is intended for inclusion with this theme and is not presented as a historical artwork or photograph.
+The theme contains five coordinated, numbered wallpapers in the same detailed retro pixel-art visual universe. The flagship remains first in sort order and is the default when the theme is applied.
+
+| # | Wallpaper | Description |
+|---:|---|---|
+| 0 | `0-sonderjysk-kagebord-main-winter.png` | Flagship Danish home with a large Sønderjysk kaffebord, fireplace, and snowy winter view. |
+| 1 | `1-sonderjysk-kagebord-winter-social.png` | Broader winter gathering with guests interacting around the kaffebord. |
+| 2 | `2-sonderjysk-kagebord-winter-evening.png` | Darker winter evening scene with stronger candlelight and firelight. |
+| 3 | `3-sonderjysk-kagebord-winter-fireplace.png` | Smaller, intimate winter gathering focused on the fireplace. |
+| 4 | `4-sonderjysk-kagebord-summer.png` | Bright summer kaffebord with an open garden and terrace atmosphere. |
+
+All included wallpapers are locally supplied AI-generated originals created specifically for this theme. They are intended for inclusion with the theme and are not presented as historical artworks or photographs.
 
 ## Icons
 
@@ -68,6 +78,8 @@ omarchy theme bg current
 omarchy theme bg next
 ```
 
+Use `omarchy theme bg next` to cycle manually through the five bundled wallpapers; the theme does not enable automatic wallpaper rotation.
+
 Personal, non-repository wallpapers can be placed in `~/.config/omarchy/backgrounds/sonderjysk-kagebord/`.
 
 ## Repository structure
@@ -83,7 +95,7 @@ LICENSE                             MIT license for theme configuration
 
 ## License
 
-The theme configuration and documentation are available under the MIT License. The included wallpaper is a locally supplied AI-generated original intended for this theme; it is included with the repository but is distinct artwork rather than configuration code.
+The theme configuration and documentation are available under the MIT License. The included wallpapers are locally supplied AI-generated originals intended for this theme; they are included with the repository but are distinct artwork rather than configuration code.
 
 ## Development status
 

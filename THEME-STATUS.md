@@ -1,0 +1,303 @@
+# Sønderjysk Kagebord — Theme Status
+
+## Environment
+
+- **Omarchy:** 4.0.1-1
+- **Live theme:** `~/.config/omarchy/themes/sonderjysk-kagebord`
+- **Publication repository:** `~/Projects/omarchy-sonderjysk-kagebord-theme`
+- **Active theme:** Sønderjysk Kagebord (`sonderjysk-kagebord`)
+- **Active/default wallpaper:** `backgrounds/0-sonderjysk-kagebord-main-winter.png`
+- **Git branch:** `master`
+- **Git status after the wallpaper-collection commit:** clean
+
+The active wallpaper is bundled with the theme. Applying the theme selects the numbered flagship first, and `omarchy theme bg next` cycles the remaining four manually.
+
+## Current theme structure
+
+Actual tracked publication tree:
+
+```text
+.
+├── .gitignore
+├── LICENSE
+├── PALETTE.md
+├── README.md
+├── backgrounds/
+│   ├── 0-sonderjysk-kagebord-main-winter.png
+│   ├── 1-sonderjysk-kagebord-winter-social.png
+│   ├── 2-sonderjysk-kagebord-winter-evening.png
+│   ├── 3-sonderjysk-kagebord-winter-fireplace.png
+│   └── 4-sonderjysk-kagebord-summer.png
+├── colors.toml
+├── icons.theme
+└── preview.png
+```
+
+| File | Purpose | Currently customized? | Safe to modify? |
+|---|---|---:|---|
+| `.gitignore` | Ignores local/editor artifacts in the publication repository. | Yes | Yes; keep it limited to non-theme artifacts. |
+| `LICENSE` | MIT license for the configuration and documentation. | Yes | Yes, only if the intended licensing changes. |
+| `PALETTE.md` | Human description of palette roles and inspiration. | Yes | Yes; update with palette changes. |
+| `README.md` | Installation, usage, wallpaper, and publishing guidance. | Yes | Yes; update when user-facing behavior changes. |
+| `backgrounds/` | Five coordinated bundled wallpapers. Prefix `0-` gives the flagship first sort order. | Yes | Yes; preserve matching preview/documentation. |
+| `colors.toml` | The 26-key semantic palette. Omarchy derives app/theme configuration from it when the theme is applied. | Yes | Yes; this is the main editing surface. |
+| `icons.theme` | GNOME icon-theme name: `Yaru-wartybrown`. | Yes | Yes, provided that icon theme is installed. |
+| `preview.png` | Theme-picker/readme preview image. | Yes | Yes; replace when the visual identity or default wallpaper changes. |
+
+## What is currently customized
+
+This is a complete, deliberately minimal theme. It currently changes:
+
+- dark semantic palette, with espresso/chocolate surfaces and linen text;
+- caramel accent (`#C98A52`), with berry/Danish red reserved for error/destructive emphasis;
+- background, foreground, selection, muted, semantic, and bright semantic colors;
+- derived terminal ANSI palette: `color0..15` resolves from the semantic colors;
+- generated application colors (including terminal, shell, Hyprland, Btop, browser, editor, and other installed Omarchy template targets) when the theme is applied;
+- GNOME icon theme to `Yaru-wartybrown`;
+- five bundled, numbered Sønderjysk kaffebord wallpapers;
+- `preview.png`, README, palette documentation, license, and repository hygiene.
+
+There are no theme-specific terminal configs, shell overrides, keyboard-RGB settings, unlock assets, editor-extension descriptors, Lua overrides, or application-specific overrides in this project. Omarchy generates its normal application configuration from `colors.toml` rather than requiring those files here.
+
+### Core colors
+
+| Key | Value |
+|---|---|
+| `mode` | `dark` |
+| `accent` | `#C98A52` |
+| `selection` | `#513326` |
+| `muted` | `#78645A` |
+
+### Background hierarchy
+
+| Key | Value |
+|---|---|
+| `background` | `#1A1210` |
+| `dark_background` | `#140D0C` |
+| `darker_background` | `#0E0908` |
+| `lighter_background` | `#2C1D18` |
+
+### Foreground hierarchy
+
+| Key | Value |
+|---|---|
+| `foreground` | `#F2E7D5` |
+| `dark_foreground` | `#8D7B6F` |
+| `light_foreground` | `#D6C5B2` |
+| `bright_foreground` | `#FFF7EA` |
+
+### Semantic colors
+
+| Key | Value |
+|---|---|
+| `red` | `#A53D3D` |
+| `yellow` | `#D2A45F` |
+| `orange` | `#C98A52` |
+| `green` | `#7F8C6B` |
+| `cyan` | `#8FA7A3` |
+| `blue` | `#7F9298` |
+| `magenta` | `#A96E73` |
+| `brown` | `#6A3E2A` |
+
+### Bright semantic colors
+
+| Key | Value |
+|---|---|
+| `bright_red` | `#C6534D` |
+| `bright_yellow` | `#E1B46D` |
+| `bright_green` | `#9AAA7A` |
+| `bright_cyan` | `#B0C2BD` |
+| `bright_blue` | `#9FB1B5` |
+| `bright_magenta` | `#C98B8E` |
+
+## Current wallpapers
+
+Current wallpaper count: **5**.
+
+| Filename | Dimensions | File size | Format | Likely role/order | Currently active? |
+|---|---:|---:|---|---|---|
+| `0-sonderjysk-kagebord-main-winter.png` | 1672 × 941 | 2,843,045 bytes (2.84 MB) | PNG, RGB | Flagship/default; `0-` sorts first | Yes |
+| `1-sonderjysk-kagebord-winter-social.png` | 1672 × 941 | 2,900,372 bytes (2.90 MB) | PNG, RGB | Broader winter social gathering | Available through manual cycling |
+| `2-sonderjysk-kagebord-winter-evening.png` | 1672 × 941 | 2,668,660 bytes (2.67 MB) | PNG, RGB | Dark candlelit winter evening | Available through manual cycling |
+| `3-sonderjysk-kagebord-winter-fireplace.png` | 1672 × 941 | 2,758,904 bytes (2.76 MB) | PNG, RGB | Intimate fireplace-focused winter gathering | Available through manual cycling |
+| `4-sonderjysk-kagebord-summer.png` | 1672 × 941 | 2,948,862 bytes (2.95 MB) | PNG, RGB | Bright summer garden/terrace variation | Available through manual cycling |
+
+Omarchy 4.0.1-1 supports multiple numbered backgrounds: `omarchy theme bg next` sorts supported image files and cycles them, wrapping at the end. The five bundled PNGs use the supported image format and are deliberately manual-only; no timed rotation is configured. Personal, non-repository backgrounds may instead go in `~/.config/omarchy/backgrounds/sonderjysk-kagebord/`.
+
+## What differs from stock Omarchy
+
+Inspected built-in themes: `everforest`, `catppuccin`, and `tokyo-night`.
+
+| Area | Sønderjysk Kagebord | Inspected stock conventions | Meaning |
+|---|---|---|---|
+| Palette and icons | `colors.toml` and `icons.theme` present | Present in all three | Matches the modern standard theme surface. |
+| Wallpapers | Five numbered bundled PNGs | Everforest: 2 files; Catppuccin: 4; Tokyo Night: 7 | A cohesive wallpaper collection with predictable manual-cycle order. |
+| Preview | `preview.png` present | Present in all three | Matches stock preview convention. |
+| Unlock assets | Absent | `unlock.png` and `preview-unlock.png` present in all three | Optional lock/boot-screen artwork is not supplied. |
+| Keyboard RGB | Absent | Present only in inspected Tokyo Night | Optional hardware-specific setting is not supplied. |
+| Shell lock override | Absent | `shell.lock.toml` in inspected Tokyo Night | Optional shell/lock appearance customization is not supplied. |
+| Neovim / VS Code descriptors | Absent | `neovim.lua` and/or `vscode.json` in inspected themes | Omarchy can generate its own color-based output; the project avoids app-specific preferences. |
+| `backgrounds/omarchy.png` | Absent | Present in all three inspected themes | Stock decorative/branding asset; not needed for this theme's wallpaper rotation. |
+| Documentation/license | README, palette guide, and MIT license present | Not consistently part of stock theme directories | Useful publication additions. |
+
+### Element classification
+
+- **Core modern theme elements:** `colors.toml` is the important portable palette source; `backgrounds/` is needed for this theme to supply a wallpaper. `icons.theme` is strongly expected by stock themes but Omarchy falls back to `Yaru-blue` if it is absent. `preview.png` is a stock-picker convention, not a runtime palette requirement.
+- **Optional supported theme elements:** `keyboard.rgb`, `shell.toml`, section overrides such as `shell.lock.toml`, `unlock.png`, `preview-unlock.png`, `btop.theme`, `chromium.theme`, `helix.toml`, and documentation/assets.
+- **Not built-in-only:** `neovim.lua`, `vscode.json`, terminal config files, and Lua files can exist in a locally authored theme, but they are not needed here and are poor publication choices.
+- **Remote-install restriction:** a theme cloned by `omarchy theme install` has all `*.lua`, `alacritty.toml`, `foot.ini`, `ghostty.conf`, `kitty.conf`, and `vscode.json` stripped before application. Omarchy regenerates terminal/editor color configuration from `colors.toml`; relying on those restricted files would make a published theme behave differently from a local copy.
+
+## What I can still customize
+
+### Recommended
+
+- Completed: add a coherent five-wallpaper set with numbered filenames, retain the flagship as `0-`, regenerate the preview, and document the collection.
+- Keep README and this status document in step with any future wallpaper or licensing changes.
+
+### Optional
+
+- Change `icons.theme` only to an icon theme known to be installed; it controls the GNOME icon-theme preference when applied.
+- Add `keyboard.rgb` if a supported ASUS ROG or Framework Laptop 16 keyboard is in use. It is a single hex color and Omarchy applies it only when the corresponding tool is available.
+- Add `unlock.png` and `preview-unlock.png` if a matching boot/unlock visual is desired. The local Plymouth command can use `unlock.png` with the palette.
+- Add `shell.toml` or a focused section override such as `shell.lock.toml` to adjust Omarchy shell surfaces, spacing, or typography. This is supported and retained for remote-installed themes, but it is separate from the palette and should be justified by a concrete visual need.
+- Change `mode` to `light` only as part of a genuinely light variant. In 4.0.1-1 it controls the generated theme type and GNOME light/dark preference; it is not a switch that makes this dark palette light automatically.
+- Put personal, non-public wallpapers in `~/.config/omarchy/backgrounds/sonderjysk-kagebord/` rather than adding them to the repository.
+
+### Advanced
+
+- Override Omarchy templates under `~/.config/omarchy/themed/*.tpl` to change how every theme generates a particular application's configuration. This is system-wide, not a property of this public theme, and creates an update-maintenance obligation.
+- Add retained app-specific color-only assets such as `btop.theme`, `chromium.theme`, or `helix.toml` where the generated configuration demonstrably needs improvement. These increase the maintenance surface and can make behavior less consistent across Omarchy releases.
+- Add a precise shell override for a single shell section. It can improve a specific interaction, but explicit values no longer automatically follow later palette refinements.
+
+### Not recommended
+
+- Do not add application-specific terminal configs (`alacritty.toml`, `foot.ini`, `ghostty.conf`, or `kitty.conf`), `vscode.json`, or Lua files. Remote installation strips them, so they reduce publication portability.
+- Do not add unnecessary `hyprland.lua` or `neovim.lua` overrides merely to customize colors; generated configuration already receives this palette. Such files create a version-sensitive maintenance burden.
+- Do not add arbitrary VS Code extension selection or application-specific overrides to a public, palette-first theme unless that dependency is intentional and documented.
+- Do not edit generated files under `~/.local/state/omarchy/current/theme/`, stock files under `/usr/share/omarchy/`, or generated application configs directly. Reapplying or refreshing a theme replaces them.
+
+## Color customization map
+
+The current file has 26 explicit keys. Omarchy resolves compatible aliases and terminal ANSI colors from them; the effects below are confirmed from the installed templates, while individual applications may use a subset.
+
+| Key | Current value | What it affects | Visual role |
+|---|---|---|---|
+| `mode` | `dark` | Generated theme type and GNOME dark preference | Declares this as a dark theme. |
+| `accent` | `#C98A52` | Buttons, highlights, active borders, selected controls, progress accents | Main caramel emphasis. |
+| `selection` | `#513326` | Selection fills; generated Btop selected/meter backgrounds | Dark warm selection surface. |
+| `muted` | `#78645A` | Disabled/comment/inactive text and subtle dividers | Quiet wood-brown secondary text. |
+| `background` | `#1A1210` | Main app/shell/editor/terminal surface; browser theme color | Coffee/chocolate base surface. |
+| `dark_background` | `#140D0C` | Apps/templates needing a deeper surface | Deep coffee layer. |
+| `darker_background` | `#0E0908` | Apps/templates needing the deepest surface | Espresso layer. |
+| `lighter_background` | `#2C1D18` | Raised/contrast background roles and generated gradients | Warm wood raised surface. |
+| `foreground` | `#F2E7D5` | Main text and normal UI foreground | Linen text. |
+| `dark_foreground` | `#8D7B6F` | Dim text and lower-emphasis foregrounds | Subdued linen. |
+| `light_foreground` | `#D6C5B2` | Secondary bright text and generated graph text | Soft cream. |
+| `bright_foreground` | `#FFF7EA` | Bright text/cursor and ANSI bright white | Whipped-cream highlight. |
+| `red` | `#A53D3D` | Errors, destructive emphasis, alert states; ANSI red | Restrained berry/Danish red. |
+| `yellow` | `#D2A45F` | Warnings, warm graph midpoint; ANSI yellow | Pastry gold. |
+| `orange` | `#C98A52` | Warm semantic/code emphasis; ANSI-derived consumers | Caramel, intentionally equal to accent. |
+| `green` | `#7F8C6B` | Success states and ANSI green | Muted sage. |
+| `cyan` | `#8FA7A3` | Informational/code/graph colors and ANSI cyan | Porcelain teal. |
+| `blue` | `#7F9298` | Informational/link/code/graph colors and ANSI blue | Muted blue-grey. |
+| `magenta` | `#A96E73` | Syntax/graph accents and ANSI magenta | Dusty berry rose. |
+| `brown` | `#6A3E2A` | Palette-aware consumers that expose a brown role | Dark baked-caramel support. |
+| `bright_red` | `#C6534D` | ANSI bright red and brighter alert/syntax use | Lifted berry red. |
+| `bright_yellow` | `#E1B46D` | ANSI bright yellow and bright warm syntax use | Lifted pastry gold. |
+| `bright_green` | `#9AAA7A` | ANSI bright green | Lifted sage. |
+| `bright_cyan` | `#B0C2BD` | ANSI bright cyan | Lifted porcelain teal. |
+| `bright_blue` | `#9FB1B5` | ANSI bright blue and brighter link/operator use | Lifted blue-grey. |
+| `bright_magenta` | `#C98B8E` | ANSI bright magenta and brighter keyword/syntax use | Lifted berry rose. |
+
+The confirmed ANSI mapping is: `color0` background, `color1` red, `color2` green, `color3` yellow, `color4` blue, `color5` magenta, `color6` cyan, `color7` foreground, `color8` muted, `color9` bright_red, `color10` bright_green, `color11` bright_yellow, `color12` bright_blue, `color13` bright_magenta, `color14` bright_cyan, and `color15` bright_foreground.
+
+## Files I should normally edit
+
+1. `colors.toml` — change palette values only when there is a visible contrast, hierarchy, or identity issue; retain caramel as the principal accent and berry red as secondary unless the design direction changes.
+2. `backgrounds/` — add or replace bundled, numbered wallpapers that fit the Sønderjysk Kagebord identity.
+3. `preview.png` — refresh after a meaningful change to the showcased/default visual.
+4. `icons.theme` — change only for a verified installed icon theme.
+5. `README.md` — maintain install/use instructions and wallpaper provenance.
+6. `PALETTE.md` — maintain the human explanation of each palette decision.
+
+## Files I should normally leave alone
+
+- `~/.local/state/omarchy/current/theme/` is Omarchy's generated/staged active-theme copy. It is rebuilt when a theme is set or refreshed.
+- Generated terminal, Btop, browser, Helix, Neovim, VS Code, shell, and related app configuration is produced from `colors.toml` and Omarchy templates. Edit this repository's palette, not generated outputs.
+- `/usr/share/omarchy/themes/`, `/usr/share/omarchy/default/themed/`, and `/usr/share/omarchy/bin/` belong to Omarchy and can change on updates. Read them for reference only.
+- Do not add remote-stripped runtime/code files to this publication repository; see the remote-install restriction above.
+
+## Suggested next improvements
+
+### Priority 1
+
+The numbered wallpaper-set recommendation is complete. Keep `0-sonderjysk-kagebord-main-winter.png` as the flagship unless a deliberately stronger replacement is created; then regenerate `preview.png` from it and revalidate manual cycling.
+
+### Priority 2
+
+Keep the current palette unchanged unless actual use reveals a contrast or hierarchy issue. The existing five-wallpaper collection already covers the intended winter social, evening, intimate, and summer moods.
+
+### Priority 3
+
+Optionally test a compatible installed icon theme or keyboard RGB color only if it improves the user's actual desktop hardware/software. Retain caramel as the main accent, berry/Danish red as secondary, and the warm Sønderjysk Kagebord identity.
+
+## Git history summary
+
+| Commit | Message | High-level change |
+|---|---|---|
+| `a68aaaf` | `feat: add Sønderjysk Kagebord Omarchy theme` | Initial implementation: palette, icon selection, winter wallpaper, preview, README, palette guide, license, and `.gitignore`. |
+| `7bd0530` | `chore: prepare theme for publication` | README-only publication preparation: preview display, clearer sections, future GitHub example, usage/background instructions, and unpublished status. |
+
+`a68aaaf..7bd0530` contains only the README changes made by `7bd0530`. The subsequent wallpaper-collection commit adds the five final wallpapers, regenerated preview, and synchronized documentation.
+
+## Live vs publication copy
+
+**Synchronized**
+
+`diff -qr` found no content differences between the live theme and publication repository. The publication copy alone contains its expected `.git` metadata directory.
+
+## Publication readiness
+
+- [x] Valid, resolvable 26-key `colors.toml` (confirmed with Omarchy's installed color resolver)
+- [x] Five bundled wallpapers present, valid, and manually cycleable
+- [x] Preview present
+- [x] Icon theme file present (`Yaru-wartybrown`)
+- [x] README and palette documentation present
+- [x] License present
+- [x] No remote-install-prohibited files are tracked
+- [x] Clean Git tree after the local wallpaper-collection commit
+- [ ] Git remote configured — no remotes are configured
+- [ ] GitHub repository created — not confirmed locally; README states it has not been published/uploaded
+- [ ] Real GitHub install tested — no evidence of a remote install test
+
+## Quick commands
+
+```bash
+# View active theme
+omarchy theme current
+
+# Apply this theme
+omarchy theme set sonderjysk-kagebord
+
+# View active wallpaper
+omarchy theme bg current
+
+# Cycle available wallpaper(s) for the active theme
+omarchy theme bg next
+
+# Inspect the live theme files
+find ~/.config/omarchy/themes/sonderjysk-kagebord -maxdepth 2 -type f | sort
+
+# Compare the live theme with the publication repository
+diff -qr ~/.config/omarchy/themes/sonderjysk-kagebord ~/Projects/omarchy-sonderjysk-kagebord-theme
+
+# Show publication-repository Git status
+git -C ~/Projects/omarchy-sonderjysk-kagebord-theme status --short --branch
+
+# Show Git history
+git -C ~/Projects/omarchy-sonderjysk-kagebord-theme log --oneline --decorate
+
+# Show current changes
+git -C ~/Projects/omarchy-sonderjysk-kagebord-theme diff
+git -C ~/Projects/omarchy-sonderjysk-kagebord-theme status --short
+```
