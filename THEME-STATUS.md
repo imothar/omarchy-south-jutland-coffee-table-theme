@@ -30,7 +30,9 @@ Actual tracked publication tree:
 │   └── 4-sonderjysk-kagebord-summer.png
 ├── colors.toml
 ├── icons.theme
-└── preview.png
+├── preview.png
+├── preview-unlock.png
+└── unlock.png
 ```
 
 | File | Purpose | Currently customized? | Safe to modify? |
@@ -43,6 +45,8 @@ Actual tracked publication tree:
 | `colors.toml` | The 26-key semantic palette. Omarchy derives app/theme configuration from it when the theme is applied. | Yes | Yes; this is the main editing surface. |
 | `icons.theme` | GNOME icon-theme name: `Yaru-wartybrown`. | Yes | Yes, provided that icon theme is installed. |
 | `preview.png` | Theme-picker/readme preview image. | Yes | Yes; replace when the visual identity or default wallpaper changes. |
+| `unlock.png` | Transparent custom Plymouth unlock emblem. | Yes | Yes; retain transparency and a layout-compatible size. |
+| `preview-unlock.png` | Omarchy-generated Plymouth unlock-screen preview. | Yes | Yes; regenerate with the official command after changing `unlock.png` or the palette. |
 
 ## What is currently customized
 
@@ -55,9 +59,10 @@ This is a complete, deliberately minimal theme. It currently changes:
 - generated application colors (including terminal, shell, Hyprland, Btop, browser, editor, and other installed Omarchy template targets) when the theme is applied;
 - GNOME icon theme to `Yaru-wartybrown`;
 - five bundled, numbered Sønderjysk kaffebord wallpapers;
+- a custom transparent Plymouth unlock emblem and generated unlock preview;
 - `preview.png`, README, palette documentation, license, and repository hygiene.
 
-There are no theme-specific terminal configs, shell overrides, keyboard-RGB settings, unlock assets, editor-extension descriptors, Lua overrides, or application-specific overrides in this project. Omarchy generates its normal application configuration from `colors.toml` rather than requiring those files here.
+There are no theme-specific terminal configs, shell overrides, keyboard-RGB settings, editor-extension descriptors, Lua overrides, or application-specific overrides in this project. Omarchy generates its normal application configuration from `colors.toml` rather than requiring those files here.
 
 ### Core colors
 
@@ -124,6 +129,20 @@ Current wallpaper count: **5**.
 
 Omarchy 4.0.1-1 supports multiple numbered backgrounds: `omarchy theme bg next` sorts supported image files and cycles them, wrapping at the end. The five bundled PNGs use the supported image format and are deliberately manual-only; no timed rotation is configured. Personal, non-repository backgrounds may instead go in `~/.config/omarchy/backgrounds/sonderjysk-kagebord/`.
 
+## Custom unlock screen
+
+| Item | Value |
+|---|---|
+| Final artwork | `unlock.png` — 420×420 PNG, RGBA with transparency, SHA-256 `d85a244c37c9fad20cc23f0397bcbdebef53d9f8a825bcddffd3469906fce41b` |
+| Selected source preserved in asset workspace | `unlock/selected/sonderjysk-kagebord-unlock.png` — 1254×1254 RGBA PNG, SHA-256 `47e4576fc956cda48b4b64099157d006275bb17da51529ed99d251cff497ce2e` |
+| Transformation | Nearest-neighbor proportional resize to 420×420 only. Omarchy’s fixed 1920×1080 preview composites logos at native size; the source would be vertically clipped and push the password field off-canvas. |
+| Generated preview | `preview-unlock.png` — 1920×1080 RGB PNG, SHA-256 `9d508f530895393a367003badce44d01534599970289bf9730aaf3d38aceef4c` |
+| Detection | Confirmed: `omarchy plymouth list` includes `Sonderjysk Kagebord` when `preview-unlock.png` is present. |
+| Selection | `omarchy plymouth set by theme sonderjysk-kagebord` uses `background` and `foreground` from `colors.toml` and this theme’s `unlock.png`. |
+| Validation | The official preview command completed successfully; the valid preview contains both the emblem and password field. |
+
+The unlock asset and preview are supported regular theme assets; neither is in Omarchy’s remote-install strip list.
+
 ## What differs from stock Omarchy
 
 Inspected built-in themes: `everforest`, `catppuccin`, and `tokyo-night`.
@@ -133,7 +152,7 @@ Inspected built-in themes: `everforest`, `catppuccin`, and `tokyo-night`.
 | Palette and icons | `colors.toml` and `icons.theme` present | Present in all three | Matches the modern standard theme surface. |
 | Wallpapers | Five numbered bundled PNGs | Everforest: 2 files; Catppuccin: 4; Tokyo Night: 7 | A cohesive wallpaper collection with predictable manual-cycle order. |
 | Preview | `preview.png` present | Present in all three | Matches stock preview convention. |
-| Unlock assets | Absent | `unlock.png` and `preview-unlock.png` present in all three | Optional lock/boot-screen artwork is not supplied. |
+| Unlock assets | `unlock.png` and `preview-unlock.png` present | Present in all three | Supported custom Plymouth artwork and generated preview. |
 | Keyboard RGB | Absent | Present only in inspected Tokyo Night | Optional hardware-specific setting is not supplied. |
 | Shell lock override | Absent | `shell.lock.toml` in inspected Tokyo Night | Optional shell/lock appearance customization is not supplied. |
 | Neovim / VS Code descriptors | Absent | `neovim.lua` and/or `vscode.json` in inspected themes | Omarchy can generate its own color-based output; the project avoids app-specific preferences. |
@@ -158,7 +177,7 @@ Inspected built-in themes: `everforest`, `catppuccin`, and `tokyo-night`.
 
 - Change `icons.theme` only to an icon theme known to be installed; it controls the GNOME icon-theme preference when applied.
 - Add `keyboard.rgb` if a supported ASUS ROG or Framework Laptop 16 keyboard is in use. It is a single hex color and Omarchy applies it only when the corresponding tool is available.
-- Add `unlock.png` and `preview-unlock.png` if a matching boot/unlock visual is desired. The local Plymouth command can use `unlock.png` with the palette.
+- Completed: add `unlock.png` and `preview-unlock.png`; the local Plymouth command uses `unlock.png` with the palette.
 - Add `shell.toml` or a focused section override such as `shell.lock.toml` to adjust Omarchy shell surfaces, spacing, or typography. This is supported and retained for remote-installed themes, but it is separate from the palette and should be justified by a concrete visual need.
 - Change `mode` to `light` only as part of a genuinely light variant. In 4.0.1-1 it controls the generated theme type and GNOME light/dark preference; it is not a switch that makes this dark palette light automatically.
 - Put personal, non-public wallpapers in `~/.config/omarchy/backgrounds/sonderjysk-kagebord/` rather than adding them to the repository.
@@ -261,6 +280,7 @@ Optionally test a compatible installed icon theme or keyboard RGB color only if 
 - [x] Valid, resolvable 26-key `colors.toml` (confirmed with Omarchy's installed color resolver)
 - [x] Five bundled wallpapers present, valid, and manually cycleable
 - [x] Preview present
+- [x] Custom unlock screen present, preview generated, and detected by Omarchy
 - [x] Icon theme file present (`Yaru-wartybrown`)
 - [x] README and palette documentation present
 - [x] License present

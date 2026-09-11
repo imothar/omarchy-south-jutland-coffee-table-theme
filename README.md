@@ -34,6 +34,16 @@ All included wallpapers are locally supplied AI-generated originals created spec
 
 The icon theme is `Yaru-wartybrown`.
 
+## Unlock screen
+
+The theme includes a matching custom pixel-art unlock emblem: a blue-and-white porcelain coffee cup beside a layered Sønderjysk-style cake in candlelight, using the same warm pixel-art visual language as the wallpaper set.
+
+`unlock.png` is the transparent Plymouth emblem, and `preview-unlock.png` is its generated Omarchy preview. Select it with the verified current Omarchy command:
+
+```bash
+omarchy plymouth set by theme sonderjysk-kagebord
+```
+
 ## Installation
 
 ### Local installation
@@ -89,6 +99,8 @@ colors.toml                         Omarchy palette
 icons.theme                         Icon theme selection
 backgrounds/                        Bundled wallpaper assets
 preview.png                         Theme preview derived from the bundled wallpaper
+unlock.png                          Transparent Plymouth unlock emblem
+preview-unlock.png                  Generated Plymouth unlock-screen preview
 PALETTE.md                          Palette roles and inspiration
 LICENSE                             MIT license for theme configuration
 ```
