@@ -12,6 +12,10 @@ The preview is derived from the flagship winter kaffebord wallpaper and represen
 
 Deep espresso and chocolate surfaces frame warm linen text. Pastry caramel is the principal accent; berry red is deliberately restrained for alerts and emphasis. The result is traditional, warm and slightly nostalgic Southern Jutland—not a generic red-and-white Danish motif. See [PALETTE.md](PALETTE.md) for the complete semantic palette.
 
+## Visual direction
+
+Sønderjysk Kagebord is inspired by the Sønderjysk kaffebord: warm coffee and cocoa surfaces, caramel accents, linen foregrounds, and pixel-art seasonal wallpapers. Shell surfaces are deliberately restrained and lightly glass-like, so the wallpaper provides the decorative character without compromising readability.
+
 ## Palette
 
 The core palette pairs espresso and chocolate backgrounds with linen foregrounds, caramel/pastry gold accents, restrained berry red, and muted sage, porcelain and warm-brown supporting tones.
@@ -34,6 +38,17 @@ All included wallpapers are locally supplied AI-generated originals created spec
 
 The icon theme is `Yaru-wartybrown`.
 
+## Included Omarchy theme components
+
+- `colors.toml` — canonical dark coffee/cocoa palette.
+- `icons.theme` — `Yaru-wartybrown` icon selection.
+- `backgrounds/` — five numbered pixel-art seasonal wallpapers.
+- `preview.png` and `preview-unlock.png` — existing theme previews.
+- `unlock.png` — matching transparent unlock emblem.
+- `shell.bar.toml`, `shell.controls.toml`, `shell.image-picker.toml`, `shell.launcher.toml`, `shell.lock.toml`, `shell.menu.toml`, `shell.notifications.toml`, `shell.polkit.toml`, `shell.popups.toml`, and `shell.tooltip.toml` — Quattro shell overrides.
+
+There are currently no manually maintained application-specific theme overrides. Omarchy generates supported application themes primarily from `colors.toml`.
+
 ## Unlock screen
 
 The theme includes a matching custom pixel-art unlock emblem: a blue-and-white porcelain coffee cup beside a layered Sønderjysk-style cake in candlelight, using the same warm pixel-art visual language as the wallpaper set.
@@ -52,6 +67,12 @@ Copy this directory to `~/.config/omarchy/themes/sonderjysk-kagebord`, then appl
 
 ```bash
 omarchy theme set sonderjysk-kagebord
+```
+
+To reapply the theme without changing the currently selected wallpaper, use the supported Omarchy environment flag:
+
+```bash
+OMARCHY_THEME_SKIP_BACKGROUND=1 omarchy theme set sonderjysk-kagebord
 ```
 
 ### After GitHub publication
@@ -92,6 +113,12 @@ Use `omarchy theme bg next` to cycle manually through the five bundled wallpaper
 
 Personal, non-repository wallpapers can be placed in `~/.config/omarchy/backgrounds/sonderjysk-kagebord/`.
 
+## Optional companion configuration
+
+This portable Omarchy theme does not install the complete desktop customization by itself. The finished desktop on the validating system also uses separate companion configuration for Hyprland look-and-feel, top-bar layout, Alacritty, Oh My Posh, the preferred terminal, and the system-level Plymouth theme. These are intentionally kept outside this theme so they can be reviewed and restored independently on another machine.
+
+Plymouth is system-level configuration and is not included in this portable Omarchy theme package.
+
 ## Repository structure
 
 ```text
@@ -111,4 +138,4 @@ The theme configuration and documentation are available under the MIT License. T
 
 ## Development status
 
-This is a complete, locally tested Omarchy 4.0.1-1 theme prepared for publication as `omarchy-sonderjysk-kagebord-theme`. It has not been published or uploaded.
+This is a complete, locally validated Omarchy 4.0.1-1 theme prepared for publication as `omarchy-sonderjysk-kagebord-theme`. It has not been published or uploaded.

@@ -1,0 +1,13 @@
+# Menu cards and list rows share the launcher material without extra chrome.
+background                = "#140D0C"
+background-alpha          = 0.95
+text                      = "#F2E7D5"
+border                    = "#6A3E2A"
+border-alpha              = 0.88
+scrim                     = "#0E0908"
+scrim-alpha               = 0.45
+selected-background       = "#513326"
+selected-background-alpha = 0.92
+selected-text             = "#FFF7EA"
+selected-border           = "#C98A52"
+selected-border-alpha     = 0.80

@@ -1,0 +1,7 @@
+# Notifications favor separation and alert readability over transparency.
+background       = "#140D0C"
+background-alpha = 0.97
+text             = "#F2E7D5"
+border           = "#6A3E2A"
+border-alpha     = 0.88
+countdown        = "#C98A52"

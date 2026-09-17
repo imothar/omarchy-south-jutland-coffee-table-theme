@@ -1,0 +1,30 @@
+# Quiet idle controls, caramel hover/focus, and a persistent but restrained
+# selected state. All colors are defined by the theme palette.
+normal-color        = "#D6C5B2"
+normal-fill-alpha   = 0.03
+normal-border       = "#6A3E2A"
+normal-border-width = 1
+normal-border-alpha = 0.55
+
+hover-cursor-color        = "accent"
+hover-cursor-fill-alpha   = 0.10
+hover-cursor-border       = "#C98A52"
+hover-cursor-border-width = 1
+hover-cursor-border-alpha = 0.42
+
+focus-color        = "accent"
+focus-fill-alpha   = 0.08
+focus-border       = "#C98A52"
+focus-border-width = 1
+focus-border-alpha = 0.82
+
+selected-color        = "accent"
+selected-fill-alpha   = 0.18
+selected-border       = "#C98A52"
+selected-border-width = 1
+selected-border-alpha = 0.68
+
+pressed-color         = "accent"
+pressed-fill-alpha    = 0.24
+selection-color       = "accent"
+selection-fill-alpha  = 0.32

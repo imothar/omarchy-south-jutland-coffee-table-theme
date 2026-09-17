@@ -8,7 +8,7 @@
 - **Active theme:** Sønderjysk Kagebord (`sonderjysk-kagebord`)
 - **Active/default wallpaper:** `backgrounds/0-sonderjysk-kagebord-main-winter.png`
 - **Git branch:** `master`
-- **Git status after the wallpaper-collection commit:** clean
+- **Portable-theme authority:** the validated live theme; reconciled into this repository on 2026-09-17.
 
 The active wallpaper is bundled with the theme. Applying the theme selects the numbered flagship first, and `omarchy theme bg next` cycles the remaining four manually.
 
@@ -32,6 +32,8 @@ Actual tracked publication tree:
 ├── icons.theme
 ├── preview.png
 ├── preview-unlock.png
+├── reconciliation-history/             Source-only pre-reconciliation variants
+├── shell.*.toml                        Ten portable Quattro shell section overrides
 └── unlock.png
 ```
 
@@ -47,6 +49,8 @@ Actual tracked publication tree:
 | `preview.png` | Theme-picker/readme preview image. | Yes | Yes; replace when the visual identity or default wallpaper changes. |
 | `unlock.png` | Transparent custom Plymouth unlock emblem. | Yes | Yes; retain transparency and a layout-compatible size. |
 | `preview-unlock.png` | Omarchy-generated Plymouth unlock-screen preview. | Yes | Yes; regenerate with the official command after changing `unlock.png` or the palette. |
+| `shell.*.toml` | Focused Quattro shell section overrides. | Yes | Yes; keep visual values coordinated with `colors.toml`. |
+| `reconciliation-history/` | Source-only preservation of pre-live portable variants. | Yes | Preserve; it is not part of the installable theme. |
 
 ## What is currently customized
 
@@ -62,7 +66,7 @@ This is a complete, deliberately minimal theme. It currently changes:
 - a custom transparent Plymouth unlock emblem and generated unlock preview;
 - `preview.png`, README, palette documentation, license, and repository hygiene.
 
-There are no theme-specific terminal configs, shell overrides, keyboard-RGB settings, editor-extension descriptors, Lua overrides, or application-specific overrides in this project. Omarchy generates its normal application configuration from `colors.toml` rather than requiring those files here.
+There are no theme-specific terminal configs, keyboard-RGB settings, editor-extension descriptors, Lua overrides, or application-specific overrides in this project. The ten `shell.*.toml` files are intentional portable Quattro shell overrides. Omarchy generates its normal application configuration from `colors.toml` rather than requiring manually maintained application files here.
 
 ### Core colors
 
@@ -133,13 +137,13 @@ Omarchy 4.0.1-1 supports multiple numbered backgrounds: `omarchy theme bg next` 
 
 | Item | Value |
 |---|---|
-| Final artwork | `unlock.png` — 420×420 PNG, RGBA with transparency, SHA-256 `d85a244c37c9fad20cc23f0397bcbdebef53d9f8a825bcddffd3469906fce41b` |
-| Selected source preserved in asset workspace | `unlock/selected/sonderjysk-kagebord-unlock.png` — 1254×1254 RGBA PNG, SHA-256 `47e4576fc956cda48b4b64099157d006275bb17da51529ed99d251cff497ce2e` |
-| Transformation | Nearest-neighbor proportional resize to 420×420 only. Omarchy’s fixed 1920×1080 preview composites logos at native size; the source would be vertically clipped and push the password field off-canvas. |
-| Generated preview | `preview-unlock.png` — 1920×1080 RGB PNG, SHA-256 `9d508f530895393a367003badce44d01534599970289bf9730aaf3d38aceef4c` |
+| Final artwork | `unlock.png` — 420×420 PNG, RGBA with transparency, SHA-256 `6901107db4f57cbaac823817d82418f2f9dbd34c0b13ba23ec51f90149ab2945` |
+| Selected source preserved in asset workspace | `../omarchy-emblem/plymouth-theme/frames/frame-00.png` — 1254×1254 RGBA animation frame with steam, flame, and cup-logo glint |
+| Transformation | Nearest-neighbor proportional resize of animation frame 0 to 420×420 only. Omarchy’s fixed 1920×1080 preview composites logos at native size; the source would be vertically clipped and push the password field off-canvas. |
+| Generated preview | `preview-unlock.png` — 1920×1080 RGB PNG, SHA-256 `685bcb680c129b69a9ac2b3d937d85a3281b8c800a633c9f74d5f17509089a16` |
 | Detection | Confirmed: `omarchy plymouth list` includes `Sonderjysk Kagebord` when `preview-unlock.png` is present. |
 | Selection | `omarchy plymouth set by theme sonderjysk-kagebord` uses `background` and `foreground` from `colors.toml` and this theme’s `unlock.png`. |
-| Validation | The official preview command completed successfully; the valid preview contains both the emblem and password field. |
+| Validation | A local reproduction of Omarchy’s preview composition completed successfully; the valid preview contains both the emblem and password field. |
 
 The unlock asset and preview are supported regular theme assets; neither is in Omarchy’s remote-install strip list.
 
@@ -154,7 +158,7 @@ Inspected built-in themes: `everforest`, `catppuccin`, and `tokyo-night`.
 | Preview | `preview.png` present | Present in all three | Matches stock preview convention. |
 | Unlock assets | `unlock.png` and `preview-unlock.png` present | Present in all three | Supported custom Plymouth artwork and generated preview. |
 | Keyboard RGB | Absent | Present only in inspected Tokyo Night | Optional hardware-specific setting is not supplied. |
-| Shell lock override | Absent | `shell.lock.toml` in inspected Tokyo Night | Optional shell/lock appearance customization is not supplied. |
+| Shell section overrides | Ten `shell.*.toml` files present | Optional in inspected stock themes | Deliberate portable Quattro shell treatment. |
 | Neovim / VS Code descriptors | Absent | `neovim.lua` and/or `vscode.json` in inspected themes | Omarchy can generate its own color-based output; the project avoids app-specific preferences. |
 | `backgrounds/omarchy.png` | Absent | Present in all three inspected themes | Stock decorative/branding asset; not needed for this theme's wallpaper rotation. |
 | Documentation/license | README, palette guide, and MIT license present | Not consistently part of stock theme directories | Useful publication additions. |
@@ -178,7 +182,7 @@ Inspected built-in themes: `everforest`, `catppuccin`, and `tokyo-night`.
 - Change `icons.theme` only to an icon theme known to be installed; it controls the GNOME icon-theme preference when applied.
 - Add `keyboard.rgb` if a supported ASUS ROG or Framework Laptop 16 keyboard is in use. It is a single hex color and Omarchy applies it only when the corresponding tool is available.
 - Completed: add `unlock.png` and `preview-unlock.png`; the local Plymouth command uses `unlock.png` with the palette.
-- Add `shell.toml` or a focused section override such as `shell.lock.toml` to adjust Omarchy shell surfaces, spacing, or typography. This is supported and retained for remote-installed themes, but it is separate from the palette and should be justified by a concrete visual need.
+- Keep the existing focused `shell.*.toml` overrides synchronized with the intended visual system. They are supported and retained for remote-installed themes.
 - Change `mode` to `light` only as part of a genuinely light variant. In 4.0.1-1 it controls the generated theme type and GNOME light/dark preference; it is not a switch that makes this dark palette light automatically.
 - Put personal, non-public wallpapers in `~/.config/omarchy/backgrounds/sonderjysk-kagebord/` rather than adding them to the repository.
 
@@ -271,9 +275,9 @@ Optionally test a compatible installed icon theme or keyboard RGB color only if 
 
 ## Live vs publication copy
 
-**Synchronized**
+**Reconciled on 2026-09-17**
 
-`diff -qr` found no content differences between the live theme and publication repository. The publication copy alone contains its expected `.git` metadata directory.
+The 24 portable files at the repository root match the validated live theme byte-for-byte. `THEME-STATUS.md` and `reconciliation-history/` are intentionally source-only and are excluded from the portable archive.
 
 ## Publication readiness
 
@@ -285,7 +289,7 @@ Optionally test a compatible installed icon theme or keyboard RGB color only if 
 - [x] README and palette documentation present
 - [x] License present
 - [x] No remote-install-prohibited files are tracked
-- [x] Clean Git tree after the local wallpaper-collection commit
+- [x] Portable root reconciled against the validated live theme
 - [ ] Git remote configured — no remotes are configured
 - [ ] GitHub repository created — not confirmed locally; README states it has not been published/uploaded
 - [ ] Real GitHub install tested — no evidence of a remote install test

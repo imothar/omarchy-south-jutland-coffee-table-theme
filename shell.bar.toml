@@ -1,0 +1,5 @@
+# Lightweight coffee-glass bar; widget layout stays in shell.json.
+background       = "#140D0C"
+background-alpha = 0.66
+text             = "#F2E7D5"
+active           = "#A53D3D"

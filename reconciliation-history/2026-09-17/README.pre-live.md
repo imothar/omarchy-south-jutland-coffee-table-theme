@@ -1,0 +1,118 @@
+# Sønderjysk Kagebord
+
+A warm dark Omarchy theme inspired by the traditional Sønderjysk kaffebord — dark coffee, homemade cakes, baked pastry, white linen, whipped cream, berry preserves, wood, porcelain and the contrast between a cold Danish day outside and a warm coffee table indoors.
+
+![Sønderjysk Kagebord preview](preview.png)
+
+## Preview
+
+The preview is derived from the flagship winter kaffebord wallpaper and represents the theme's intended warm interior/cold outdoor contrast.
+
+## Concept
+
+Deep espresso and chocolate surfaces frame warm linen text. Pastry caramel is the principal accent; berry red is deliberately restrained for alerts and emphasis. The result is traditional, warm and slightly nostalgic Southern Jutland—not a generic red-and-white Danish motif. See [PALETTE.md](PALETTE.md) for the complete semantic palette.
+
+## Palette
+
+The core palette pairs espresso and chocolate backgrounds with linen foregrounds, caramel/pastry gold accents, restrained berry red, and muted sage, porcelain and warm-brown supporting tones.
+
+## Wallpapers
+
+The theme contains five coordinated, numbered wallpapers in the same detailed retro pixel-art visual universe. The flagship remains first in sort order and is the default when the theme is applied.
+
+| # | Wallpaper | Description |
+|---:|---|---|
+| 0 | `0-sonderjysk-kagebord-main-winter.png` | Flagship Danish home with a large Sønderjysk kaffebord, fireplace, and snowy winter view. |
+| 1 | `1-sonderjysk-kagebord-winter-social.png` | Broader winter gathering with guests interacting around the kaffebord. |
+| 2 | `2-sonderjysk-kagebord-winter-evening.png` | Darker winter evening scene with stronger candlelight and firelight. |
+| 3 | `3-sonderjysk-kagebord-winter-fireplace.png` | Smaller, intimate winter gathering focused on the fireplace. |
+| 4 | `4-sonderjysk-kagebord-summer.png` | Bright summer kaffebord with an open garden and terrace atmosphere. |
+
+All included wallpapers are locally supplied AI-generated originals created specifically for this theme. They are intended for inclusion with the theme and are not presented as historical artworks or photographs.
+
+## Icons
+
+The icon theme is `Yaru-wartybrown`.
+
+## Unlock screen
+
+The theme includes a matching custom pixel-art unlock emblem: a blue-and-white porcelain coffee cup beside a layered Sønderjysk-style cake in candlelight, using the same warm pixel-art visual language as the wallpaper set.
+
+`unlock.png` is the transparent static fallback (frame 0 of the animated asset), and `preview-unlock.png` is its generated Omarchy preview. Select the normal static screen with:
+
+```bash
+omarchy plymouth set by theme sonderjysk-kagebord
+```
+
+The separate animated Plymouth layer and its reversible installer are kept in
+the sibling `../omarchy-emblem/` workspace so ordinary Omarchy theme switching
+remains supported.
+
+## Installation
+
+### Local installation
+
+Copy this directory to `~/.config/omarchy/themes/sonderjysk-kagebord`, then apply it:
+
+```bash
+omarchy theme set sonderjysk-kagebord
+```
+
+### After GitHub publication
+
+Replace `YOUR-USERNAME` with the account that publishes this repository, then install it with:
+
+```bash
+omarchy theme install https://github.com/YOUR-USERNAME/omarchy-sonderjysk-kagebord-theme
+omarchy theme set sonderjysk-kagebord
+```
+
+The GitHub repository does not exist yet; this command is a future installation example only.
+
+## Usage
+
+Apply the theme:
+
+```bash
+omarchy theme set sonderjysk-kagebord
+```
+
+Restore Everforest:
+
+```bash
+omarchy theme set everforest
+```
+
+## Background switching
+
+Check the active wallpaper or cycle bundled wallpapers:
+
+```bash
+omarchy theme bg current
+omarchy theme bg next
+```
+
+Use `omarchy theme bg next` to cycle manually through the five bundled wallpapers; the theme does not enable automatic wallpaper rotation.
+
+Personal, non-repository wallpapers can be placed in `~/.config/omarchy/backgrounds/sonderjysk-kagebord/`.
+
+## Repository structure
+
+```text
+colors.toml                         Omarchy palette
+icons.theme                         Icon theme selection
+backgrounds/                        Bundled wallpaper assets
+preview.png                         Theme preview derived from the bundled wallpaper
+unlock.png                          Transparent Plymouth unlock emblem
+preview-unlock.png                  Generated Plymouth unlock-screen preview
+PALETTE.md                          Palette roles and inspiration
+LICENSE                             MIT license for theme configuration
+```
+
+## License
+
+The theme configuration and documentation are available under the MIT License. The included wallpapers are locally supplied AI-generated originals intended for this theme; they are included with the repository but are distinct artwork rather than configuration code.
+
+## Development status
+
+This is a complete, locally tested Omarchy 4.0.1-1 theme prepared for publication as `omarchy-sonderjysk-kagebord-theme`. It has not been published or uploaded.
