@@ -10,7 +10,7 @@
 - **Git branch:** `master`
 - **Portable-theme authority:** the validated live theme; reconciled into this repository on 2026-09-17.
 
-The active wallpaper is bundled with the theme. Applying the theme selects the numbered flagship first, and `omarchy theme bg next` cycles the remaining four manually.
+The active wallpaper is bundled with the theme. Applying the theme selects the numbered flagship first, and `omarchy theme bg next` can manually cycle the remaining nine.
 
 ## Current theme structure
 
@@ -27,7 +27,12 @@ Actual tracked publication tree:
 │   ├── 1-sonderjysk-kagebord-winter-social.png
 │   ├── 2-sonderjysk-kagebord-winter-evening.png
 │   ├── 3-sonderjysk-kagebord-winter-fireplace.png
-│   └── 4-sonderjysk-kagebord-summer.png
+│   ├── 4-sonderjysk-kagebord-summer-garden.png
+│   ├── 5-sonderjysk-kagebord-autumn.png
+│   ├── 6-sonderjysk-kagebord-late-night-candlelight.png
+│   ├── 8-sonderjysk-kagebord-spring.png
+│   ├── 9-sonderjysk-kagebord-rainy-day-indoor.png
+│   └── 10-sonderjysk-kagebord-christmas.png
 ├── colors.toml
 ├── icons.theme
 ├── preview.png
@@ -43,7 +48,7 @@ Actual tracked publication tree:
 | `LICENSE` | MIT license for the configuration and documentation. | Yes | Yes, only if the intended licensing changes. |
 | `PALETTE.md` | Human description of palette roles and inspiration. | Yes | Yes; update with palette changes. |
 | `README.md` | Installation, usage, wallpaper, and publishing guidance. | Yes | Yes; update when user-facing behavior changes. |
-| `backgrounds/` | Five coordinated bundled wallpapers. Prefix `0-` gives the flagship first sort order. | Yes | Yes; preserve matching preview/documentation. |
+| `backgrounds/` | Ten coordinated bundled wallpapers. Prefix `0-` gives the flagship first sort order. | Yes | Yes; preserve matching preview/documentation. |
 | `colors.toml` | The 26-key semantic palette. Omarchy derives app/theme configuration from it when the theme is applied. | Yes | Yes; this is the main editing surface. |
 | `icons.theme` | GNOME icon-theme name: `Yaru-wartybrown`. | Yes | Yes, provided that icon theme is installed. |
 | `preview.png` | Theme-picker/readme preview image. | Yes | Yes; replace when the visual identity or default wallpaper changes. |
@@ -62,7 +67,7 @@ This is a complete, deliberately minimal theme. It currently changes:
 - derived terminal ANSI palette: `color0..15` resolves from the semantic colors;
 - generated application colors (including terminal, shell, Hyprland, Btop, browser, editor, and other installed Omarchy template targets) when the theme is applied;
 - GNOME icon theme to `Yaru-wartybrown`;
-- five bundled, numbered Sønderjysk kaffebord wallpapers;
+- ten bundled, numbered Sønderjysk kaffebord wallpapers;
 - a custom transparent Plymouth unlock emblem and generated unlock preview;
 - `preview.png`, README, palette documentation, license, and repository hygiene.
 
@@ -121,7 +126,7 @@ There are no theme-specific terminal configs, keyboard-RGB settings, editor-exte
 
 ## Current wallpapers
 
-Current wallpaper count: **5**.
+Current wallpaper count: **10**.
 
 | Filename | Dimensions | File size | Format | Likely role/order | Currently active? |
 |---|---:|---:|---|---|---|
@@ -129,9 +134,14 @@ Current wallpaper count: **5**.
 | `1-sonderjysk-kagebord-winter-social.png` | 1672 × 941 | 2,900,372 bytes (2.90 MB) | PNG, RGB | Broader winter social gathering | Available through manual cycling |
 | `2-sonderjysk-kagebord-winter-evening.png` | 1672 × 941 | 2,668,660 bytes (2.67 MB) | PNG, RGB | Dark candlelit winter evening | Available through manual cycling |
 | `3-sonderjysk-kagebord-winter-fireplace.png` | 1672 × 941 | 2,758,904 bytes (2.76 MB) | PNG, RGB | Intimate fireplace-focused winter gathering | Available through manual cycling |
-| `4-sonderjysk-kagebord-summer.png` | 1672 × 941 | 2,948,862 bytes (2.95 MB) | PNG, RGB | Bright summer garden/terrace variation | Available through manual cycling |
+| `4-sonderjysk-kagebord-summer-garden.png` | 1672 × 941 | 2,948,862 bytes (2.95 MB) | PNG, RGB | Bright summer garden/terrace variation | Available through manual cycling |
+| `5-sonderjysk-kagebord-autumn.png` | 1672 × 941 | 2,757,607 bytes (2.76 MB) | PNG, RGB | Autumn gathering with harvest foliage and cakes | Available through manual cycling |
+| `6-sonderjysk-kagebord-late-night-candlelight.png` | 1672 × 941 | 2,435,597 bytes (2.44 MB) | PNG, RGB | Moonlit late-night candlelit gathering | Available through manual cycling |
+| `8-sonderjysk-kagebord-spring.png` | 1672 × 941 | 3,101,101 bytes (3.10 MB) | PNG, RGB | Spring garden gathering with blossoms | Available through manual cycling |
+| `9-sonderjysk-kagebord-rainy-day-indoor.png` | 1672 × 941 | 2,684,451 bytes (2.68 MB) | PNG, RGB | Cozy indoor gathering with rain outside | Available through manual cycling |
+| `10-sonderjysk-kagebord-christmas.png` | 1672 × 941 | 2,658,806 bytes (2.66 MB) | PNG, RGB | Christmas scene with lit tree, presents, and seasonal pastries | Available through manual cycling |
 
-Omarchy 4.0.1-1 supports multiple numbered backgrounds: `omarchy theme bg next` sorts supported image files and cycles them, wrapping at the end. The five bundled PNGs use the supported image format and are deliberately manual-only; no timed rotation is configured. Personal, non-repository backgrounds may instead go in `~/.config/omarchy/backgrounds/sonderjysk-kagebord/`.
+Omarchy 4.0.1-1 dynamically discovers supported numbered backgrounds: `omarchy background` opens the normal selector and `omarchy theme bg next` sorts supported image files and cycles them, wrapping at the end. The ten bundled PNGs use the supported image format and are deliberately manual-only; no timed rotation is configured. Personal, non-repository backgrounds may instead go in `~/.config/omarchy/backgrounds/sonderjysk-kagebord/`.
 
 ## Custom unlock screen
 
@@ -154,7 +164,7 @@ Inspected built-in themes: `everforest`, `catppuccin`, and `tokyo-night`.
 | Area | Sønderjysk Kagebord | Inspected stock conventions | Meaning |
 |---|---|---|---|
 | Palette and icons | `colors.toml` and `icons.theme` present | Present in all three | Matches the modern standard theme surface. |
-| Wallpapers | Five numbered bundled PNGs | Everforest: 2 files; Catppuccin: 4; Tokyo Night: 7 | A cohesive wallpaper collection with predictable manual-cycle order. |
+| Wallpapers | Ten numbered bundled PNGs | Everforest: 2 files; Catppuccin: 4; Tokyo Night: 7 | A cohesive wallpaper collection with predictable manual-cycle order. |
 | Preview | `preview.png` present | Present in all three | Matches stock preview convention. |
 | Unlock assets | `unlock.png` and `preview-unlock.png` present | Present in all three | Supported custom Plymouth artwork and generated preview. |
 | Keyboard RGB | Absent | Present only in inspected Tokyo Night | Optional hardware-specific setting is not supplied. |
@@ -174,7 +184,7 @@ Inspected built-in themes: `everforest`, `catppuccin`, and `tokyo-night`.
 
 ### Recommended
 
-- Completed: add a coherent five-wallpaper set with numbered filenames, retain the flagship as `0-`, regenerate the preview, and document the collection.
+- Completed: expand to a coherent ten-wallpaper set with visually descriptive numbered filenames while retaining the flagship as `0-`.
 - Keep README and this status document in step with any future wallpaper or licensing changes.
 
 ### Optional
@@ -258,7 +268,7 @@ The numbered wallpaper-set recommendation is complete. Keep `0-sonderjysk-kagebo
 
 ### Priority 2
 
-Keep the current palette unchanged unless actual use reveals a contrast or hierarchy issue. The existing five-wallpaper collection already covers the intended winter social, evening, intimate, and summer moods.
+Keep the current palette unchanged unless actual use reveals a contrast or hierarchy issue. The ten-wallpaper collection covers winter social, winter evening, fireplace, summer, autumn, late-night, spring, rainy-day, and Christmas moods.
 
 ### Priority 3
 
@@ -277,12 +287,12 @@ Optionally test a compatible installed icon theme or keyboard RGB color only if 
 
 **Reconciled on 2026-09-17**
 
-The 24 portable files at the repository root match the validated live theme byte-for-byte. `THEME-STATUS.md` and `reconciliation-history/` are intentionally source-only and are excluded from the portable archive.
+The 29 portable files at the repository root match the validated live theme byte-for-byte. `THEME-STATUS.md` and `reconciliation-history/` are intentionally source-only and are excluded from the portable archive.
 
 ## Publication readiness
 
 - [x] Valid, resolvable 26-key `colors.toml` (confirmed with Omarchy's installed color resolver)
-- [x] Five bundled wallpapers present, valid, and manually cycleable
+- [x] Ten bundled wallpapers present, valid, and manually selectable/cycleable
 - [x] Preview present
 - [x] Custom unlock screen present, preview generated, and detected by Omarchy
 - [x] Icon theme file present (`Yaru-wartybrown`)

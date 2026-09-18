@@ -22,7 +22,7 @@ The core palette pairs espresso and chocolate backgrounds with linen foregrounds
 
 ## Wallpapers
 
-The theme contains five coordinated, numbered wallpapers in the same detailed retro pixel-art visual universe. The flagship remains first in sort order and is the default when the theme is applied.
+The theme contains ten coordinated, numbered wallpapers in the same detailed retro pixel-art visual universe. The flagship remains first in sort order and is the default when the theme is applied.
 
 | # | Wallpaper | Description |
 |---:|---|---|
@@ -30,7 +30,12 @@ The theme contains five coordinated, numbered wallpapers in the same detailed re
 | 1 | `1-sonderjysk-kagebord-winter-social.png` | Broader winter gathering with guests interacting around the kaffebord. |
 | 2 | `2-sonderjysk-kagebord-winter-evening.png` | Darker winter evening scene with stronger candlelight and firelight. |
 | 3 | `3-sonderjysk-kagebord-winter-fireplace.png` | Smaller, intimate winter gathering focused on the fireplace. |
-| 4 | `4-sonderjysk-kagebord-summer.png` | Bright summer kaffebord with an open garden and terrace atmosphere. |
+| 4 | `4-sonderjysk-kagebord-summer-garden.png` | Bright summer kaffebord with an open garden and terrace atmosphere. |
+| 5 | `5-sonderjysk-kagebord-autumn.png` | Autumn gathering with orange foliage and harvest-season cakes. |
+| 6 | `6-sonderjysk-kagebord-late-night-candlelight.png` | Moonlit late-night indoor gathering illuminated by candles and firelight. |
+| 8 | `8-sonderjysk-kagebord-spring.png` | Spring kaffebord with blossoms, garden flowers, and bright daytime light. |
+| 9 | `9-sonderjysk-kagebord-rainy-day-indoor.png` | Cozy indoor gathering with rain visible beyond the windows. |
+| 10 | `10-sonderjysk-kagebord-christmas.png` | Christmas kaffebord with a lit tree, presents, and seasonal pastries. |
 
 All included wallpapers are locally supplied AI-generated originals created specifically for this theme. They are intended for inclusion with the theme and are not presented as historical artworks or photographs.
 
@@ -42,7 +47,7 @@ The icon theme is `Yaru-wartybrown`.
 
 - `colors.toml` — canonical dark coffee/cocoa palette.
 - `icons.theme` — `Yaru-wartybrown` icon selection.
-- `backgrounds/` — five numbered pixel-art seasonal wallpapers.
+- `backgrounds/` — ten numbered pixel-art seasonal wallpapers.
 - `preview.png` and `preview-unlock.png` — existing theme previews.
 - `unlock.png` — matching transparent unlock emblem.
 - `shell.bar.toml`, `shell.controls.toml`, `shell.image-picker.toml`, `shell.launcher.toml`, `shell.lock.toml`, `shell.menu.toml`, `shell.notifications.toml`, `shell.polkit.toml`, `shell.popups.toml`, and `shell.tooltip.toml` — Quattro shell overrides.
@@ -102,14 +107,15 @@ omarchy theme set everforest
 
 ## Background switching
 
-Check the active wallpaper or cycle bundled wallpapers:
+Open Omarchy's standard wallpaper selector, check the active wallpaper, or cycle bundled wallpapers manually:
 
 ```bash
+omarchy background
 omarchy theme bg current
 omarchy theme bg next
 ```
 
-Use `omarchy theme bg next` to cycle manually through the five bundled wallpapers; the theme does not enable automatic wallpaper rotation.
+The selector and `omarchy theme bg next` discover all supported images in `backgrounds/`. Use `omarchy theme bg next` only to cycle manually through the ten bundled wallpapers; the theme does not enable automatic wallpaper rotation.
 
 Personal, non-repository wallpapers can be placed in `~/.config/omarchy/backgrounds/sonderjysk-kagebord/`.
 
