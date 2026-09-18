@@ -136,11 +136,14 @@ unlock.png                          Transparent Plymouth unlock emblem
 preview-unlock.png                  Generated Plymouth unlock-screen preview
 PALETTE.md                          Palette roles and inspiration
 LICENSE                             MIT license for theme configuration
+ARTWORK-LICENSE.md                  CC0 1.0 Universal dedication for original artwork
 ```
 
 ## License
 
-The theme configuration and documentation are available under the MIT License. The included wallpapers are locally supplied AI-generated originals intended for this theme; they are included with the repository but are distinct artwork rather than configuration code.
+Theme configuration, code-like files, and documentation are available under the MIT License in [LICENSE](LICENSE). The original AI-generated image artwork—including wallpapers, preview images, unlock artwork, and preserved original image variants—is available under the [CC0 1.0 Universal Public Domain Dedication](ARTWORK-LICENSE.md).
+
+`Yaru-wartybrown` is referenced by name as the selected icon theme; its assets are not bundled in this repository.
 
 ## Development status
 
