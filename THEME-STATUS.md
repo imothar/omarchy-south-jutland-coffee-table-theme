@@ -1,12 +1,12 @@
-# Sønderjysk Kagebord — Theme Status
+# South Jutland Coffee Table — Theme Status
 
 ## Environment
 
 - **Omarchy:** 4.0.1-1
-- **Live theme:** `~/.config/omarchy/themes/sonderjysk-kagebord`
-- **Publication repository:** `~/Projects/omarchy-sonderjysk-kagebord-theme`
-- **Active theme:** Sønderjysk Kagebord (`sonderjysk-kagebord`)
-- **Default wallpaper:** `backgrounds/0-sonderjysk-kagebord-main-winter.png`
+- **Live theme:** `~/.config/omarchy/themes/south-jutland-coffee-table`
+- **Publication repository:** `~/Projects/omarchy-south-jutland-coffee-table-theme`
+- **Active theme:** South Jutland Coffee Table (`south-jutland-coffee-table`)
+- **Default wallpaper:** `backgrounds/0-south-jutland-coffee-table-main-winter.png`
 - **Git branch:** `master`
 - **Portable-theme authority:** the validated live theme; reconciled into this repository on 2026-09-17.
 
@@ -23,16 +23,16 @@ Actual tracked publication tree:
 ├── PALETTE.md
 ├── README.md
 ├── backgrounds/
-│   ├── 0-sonderjysk-kagebord-main-winter.png
-│   ├── 1-sonderjysk-kagebord-winter-social.png
-│   ├── 2-sonderjysk-kagebord-winter-evening.png
-│   ├── 3-sonderjysk-kagebord-winter-fireplace.png
-│   ├── 4-sonderjysk-kagebord-summer-garden.png
-│   ├── 5-sonderjysk-kagebord-autumn.png
-│   ├── 6-sonderjysk-kagebord-late-night-candlelight.png
-│   ├── 8-sonderjysk-kagebord-spring.png
-│   ├── 9-sonderjysk-kagebord-rainy-day-indoor.png
-│   └── 10-sonderjysk-kagebord-christmas.png
+│   ├── 0-south-jutland-coffee-table-main-winter.png
+│   ├── 1-south-jutland-coffee-table-winter-social.png
+│   ├── 2-south-jutland-coffee-table-winter-evening.png
+│   ├── 3-south-jutland-coffee-table-winter-fireplace.png
+│   ├── 4-south-jutland-coffee-table-summer-garden.png
+│   ├── 5-south-jutland-coffee-table-autumn.png
+│   ├── 6-south-jutland-coffee-table-late-night-candlelight.png
+│   ├── 8-south-jutland-coffee-table-spring.png
+│   ├── 9-south-jutland-coffee-table-rainy-day-indoor.png
+│   └── 10-south-jutland-coffee-table-christmas.png
 ├── colors.toml
 ├── icons.theme
 ├── preview.png
@@ -130,18 +130,18 @@ Current wallpaper count: **10**.
 
 | Filename | Dimensions | File size | Format | Likely role/order | Selection behavior |
 |---|---:|---:|---|---|---|
-| `0-sonderjysk-kagebord-main-winter.png` | 1672 × 941 | 2,843,045 bytes (2.84 MB) | PNG, RGB | Flagship/default; `0-` sorts first | Default when the theme is applied without preserving an existing selection |
-| `1-sonderjysk-kagebord-winter-social.png` | 1672 × 941 | 2,900,372 bytes (2.90 MB) | PNG, RGB | Broader winter social gathering | Available through manual cycling |
-| `2-sonderjysk-kagebord-winter-evening.png` | 1672 × 941 | 2,668,660 bytes (2.67 MB) | PNG, RGB | Dark candlelit winter evening | Available through manual cycling |
-| `3-sonderjysk-kagebord-winter-fireplace.png` | 1672 × 941 | 2,758,904 bytes (2.76 MB) | PNG, RGB | Intimate fireplace-focused winter gathering | Available through manual cycling |
-| `4-sonderjysk-kagebord-summer-garden.png` | 1672 × 941 | 2,948,862 bytes (2.95 MB) | PNG, RGB | Bright summer garden/terrace variation | Available through manual cycling |
-| `5-sonderjysk-kagebord-autumn.png` | 1672 × 941 | 2,757,607 bytes (2.76 MB) | PNG, RGB | Autumn gathering with harvest foliage and cakes | Available through manual cycling |
-| `6-sonderjysk-kagebord-late-night-candlelight.png` | 1672 × 941 | 2,435,597 bytes (2.44 MB) | PNG, RGB | Moonlit late-night candlelit gathering | Available through manual cycling |
-| `8-sonderjysk-kagebord-spring.png` | 1672 × 941 | 3,101,101 bytes (3.10 MB) | PNG, RGB | Spring garden gathering with blossoms | Available through manual cycling |
-| `9-sonderjysk-kagebord-rainy-day-indoor.png` | 1672 × 941 | 2,684,451 bytes (2.68 MB) | PNG, RGB | Cozy indoor gathering with rain outside | Available through manual cycling |
-| `10-sonderjysk-kagebord-christmas.png` | 1672 × 941 | 2,658,806 bytes (2.66 MB) | PNG, RGB | Christmas scene with lit tree, presents, and seasonal pastries | Available through manual cycling |
+| `0-south-jutland-coffee-table-main-winter.png` | 1672 × 941 | 2,843,045 bytes (2.84 MB) | PNG, RGB | Flagship/default; `0-` sorts first | Default when the theme is applied without preserving an existing selection |
+| `1-south-jutland-coffee-table-winter-social.png` | 1672 × 941 | 2,900,372 bytes (2.90 MB) | PNG, RGB | Broader winter social gathering | Available through manual cycling |
+| `2-south-jutland-coffee-table-winter-evening.png` | 1672 × 941 | 2,668,660 bytes (2.67 MB) | PNG, RGB | Dark candlelit winter evening | Available through manual cycling |
+| `3-south-jutland-coffee-table-winter-fireplace.png` | 1672 × 941 | 2,758,904 bytes (2.76 MB) | PNG, RGB | Intimate fireplace-focused winter gathering | Available through manual cycling |
+| `4-south-jutland-coffee-table-summer-garden.png` | 1672 × 941 | 2,948,862 bytes (2.95 MB) | PNG, RGB | Bright summer garden/terrace variation | Available through manual cycling |
+| `5-south-jutland-coffee-table-autumn.png` | 1672 × 941 | 2,757,607 bytes (2.76 MB) | PNG, RGB | Autumn gathering with harvest foliage and cakes | Available through manual cycling |
+| `6-south-jutland-coffee-table-late-night-candlelight.png` | 1672 × 941 | 2,435,597 bytes (2.44 MB) | PNG, RGB | Moonlit late-night candlelit gathering | Available through manual cycling |
+| `8-south-jutland-coffee-table-spring.png` | 1672 × 941 | 3,101,101 bytes (3.10 MB) | PNG, RGB | Spring garden gathering with blossoms | Available through manual cycling |
+| `9-south-jutland-coffee-table-rainy-day-indoor.png` | 1672 × 941 | 2,684,451 bytes (2.68 MB) | PNG, RGB | Cozy indoor gathering with rain outside | Available through manual cycling |
+| `10-south-jutland-coffee-table-christmas.png` | 1672 × 941 | 2,658,806 bytes (2.66 MB) | PNG, RGB | Christmas scene with lit tree, presents, and seasonal pastries | Available through manual cycling |
 
-Omarchy 4.0.1-1 dynamically discovers supported numbered backgrounds: `omarchy background` opens the normal selector and `omarchy theme bg next` sorts supported image files and cycles them, wrapping at the end. The ten bundled PNGs use the supported image format and are deliberately manual-only; no timed rotation is configured. Personal, non-repository backgrounds may instead go in `~/.config/omarchy/backgrounds/sonderjysk-kagebord/`.
+Omarchy 4.0.1-1 dynamically discovers supported numbered backgrounds: `omarchy background` opens the normal selector and `omarchy theme bg next` sorts supported image files and cycles them, wrapping at the end. The ten bundled PNGs use the supported image format and are deliberately manual-only; no timed rotation is configured. Personal, non-repository backgrounds may instead go in `~/.config/omarchy/backgrounds/south-jutland-coffee-table/`.
 
 ## Custom unlock screen
 
@@ -151,8 +151,8 @@ Omarchy 4.0.1-1 dynamically discovers supported numbered backgrounds: `omarchy b
 | Selected source preserved in asset workspace | `../omarchy-emblem/plymouth-theme/frames/frame-00.png` — 1254×1254 RGBA animation frame with steam, flame, and cup-logo glint |
 | Transformation | Nearest-neighbor proportional resize of animation frame 0 to 420×420 only. Omarchy’s fixed 1920×1080 preview composites logos at native size; the source would be vertically clipped and push the password field off-canvas. |
 | Generated preview | `preview-unlock.png` — 1920×1080 RGB PNG, SHA-256 `685bcb680c129b69a9ac2b3d937d85a3281b8c800a633c9f74d5f17509089a16` |
-| Detection | Confirmed: `omarchy plymouth list` includes `Sonderjysk Kagebord` when `preview-unlock.png` is present. |
-| Selection | `omarchy plymouth set by theme sonderjysk-kagebord` uses `background` and `foreground` from `colors.toml` and this theme’s `unlock.png`. |
+| Detection | Confirmed: `omarchy plymouth list` includes `South Jutland Coffee Table` when `preview-unlock.png` is present. |
+| Selection | `omarchy plymouth set by theme south-jutland-coffee-table` uses `background` and `foreground` from `colors.toml` and this theme’s `unlock.png`. |
 | Validation | A local reproduction of Omarchy’s preview composition completed successfully; the valid preview contains both the emblem and password field. |
 
 The unlock asset and preview are supported regular theme assets; neither is in Omarchy’s remote-install strip list.
@@ -161,7 +161,7 @@ The unlock asset and preview are supported regular theme assets; neither is in O
 
 Inspected built-in themes: `everforest`, `catppuccin`, and `tokyo-night`.
 
-| Area | Sønderjysk Kagebord | Inspected stock conventions | Meaning |
+| Area | South Jutland Coffee Table | Inspected stock conventions | Meaning |
 |---|---|---|---|
 | Palette and icons | `colors.toml` and `icons.theme` present | Present in all three | Matches the modern standard theme surface. |
 | Wallpapers | Ten numbered bundled PNGs | Everforest: 2 files; Catppuccin: 4; Tokyo Night: 7 | A cohesive wallpaper collection with predictable manual-cycle order. |
@@ -194,7 +194,7 @@ Inspected built-in themes: `everforest`, `catppuccin`, and `tokyo-night`.
 - Completed: add `unlock.png` and `preview-unlock.png`; the local Plymouth command uses `unlock.png` with the palette.
 - Keep the existing focused `shell.*.toml` overrides synchronized with the intended visual system. They are supported and retained for remote-installed themes.
 - Change `mode` to `light` only as part of a genuinely light variant. In 4.0.1-1 it controls the generated theme type and GNOME light/dark preference; it is not a switch that makes this dark palette light automatically.
-- Put personal, non-public wallpapers in `~/.config/omarchy/backgrounds/sonderjysk-kagebord/` rather than adding them to the repository.
+- Put personal, non-public wallpapers in `~/.config/omarchy/backgrounds/south-jutland-coffee-table/` rather than adding them to the repository.
 
 ### Advanced
 
@@ -247,7 +247,7 @@ The confirmed ANSI mapping is: `color0` background, `color1` red, `color2` green
 ## Files I should normally edit
 
 1. `colors.toml` — change palette values only when there is a visible contrast, hierarchy, or identity issue; retain caramel as the principal accent and berry red as secondary unless the design direction changes.
-2. `backgrounds/` — add or replace bundled, numbered wallpapers that fit the Sønderjysk Kagebord identity.
+2. `backgrounds/` — add or replace bundled, numbered wallpapers that fit the South Jutland Coffee Table identity.
 3. `preview.png` — refresh after a meaningful change to the showcased/default visual.
 4. `icons.theme` — change only for a verified installed icon theme.
 5. `README.md` — maintain install/use instructions and wallpaper provenance.
@@ -264,7 +264,7 @@ The confirmed ANSI mapping is: `color0` background, `color1` red, `color2` green
 
 ### Priority 1
 
-The numbered wallpaper-set recommendation is complete. Keep `0-sonderjysk-kagebord-main-winter.png` as the flagship unless a deliberately stronger replacement is created; then regenerate `preview.png` from it and revalidate manual cycling.
+The numbered wallpaper-set recommendation is complete. Keep `0-south-jutland-coffee-table-main-winter.png` as the flagship unless a deliberately stronger replacement is created; then regenerate `preview.png` from it and revalidate manual cycling.
 
 ### Priority 2
 
@@ -272,7 +272,7 @@ Keep the current palette unchanged unless actual use reveals a contrast or hiera
 
 ### Priority 3
 
-Optionally test a compatible installed icon theme or keyboard RGB color only if it improves the user's actual desktop hardware/software. Retain caramel as the main accent, berry/Danish red as secondary, and the warm Sønderjysk Kagebord identity.
+Optionally test a compatible installed icon theme or keyboard RGB color only if it improves the user's actual desktop hardware/software. Retain caramel as the main accent, berry/Danish red as secondary, and the warm South Jutland Coffee Table identity.
 
 ## Git history summary
 
@@ -287,7 +287,7 @@ Optionally test a compatible installed icon theme or keyboard RGB color only if 
 
 **Reconciled on 2026-09-17**
 
-The 29 portable files at the repository root match the validated live theme byte-for-byte. `THEME-STATUS.md` and `reconciliation-history/` are intentionally source-only and are excluded from the portable archive.
+The 30 portable files at the repository root match the validated live theme byte-for-byte. `THEME-STATUS.md` and `reconciliation-history/` are intentionally source-only and are excluded from the portable archive.
 
 ## Publication readiness
 
@@ -311,7 +311,7 @@ The 29 portable files at the repository root match the validated live theme byte
 omarchy theme current
 
 # Apply this theme
-omarchy theme set sonderjysk-kagebord
+omarchy theme set south-jutland-coffee-table
 
 # View active wallpaper
 omarchy theme bg current
@@ -320,18 +320,18 @@ omarchy theme bg current
 omarchy theme bg next
 
 # Inspect the live theme files
-find ~/.config/omarchy/themes/sonderjysk-kagebord -maxdepth 2 -type f | sort
+find ~/.config/omarchy/themes/south-jutland-coffee-table -maxdepth 2 -type f | sort
 
 # Compare the live theme with the publication repository
-diff -qr ~/.config/omarchy/themes/sonderjysk-kagebord ~/Projects/omarchy-sonderjysk-kagebord-theme
+diff -qr ~/.config/omarchy/themes/south-jutland-coffee-table ~/Projects/omarchy-south-jutland-coffee-table-theme
 
 # Show publication-repository Git status
-git -C ~/Projects/omarchy-sonderjysk-kagebord-theme status --short --branch
+git -C ~/Projects/omarchy-south-jutland-coffee-table-theme status --short --branch
 
 # Show Git history
-git -C ~/Projects/omarchy-sonderjysk-kagebord-theme log --oneline --decorate
+git -C ~/Projects/omarchy-south-jutland-coffee-table-theme log --oneline --decorate
 
 # Show current changes
-git -C ~/Projects/omarchy-sonderjysk-kagebord-theme diff
-git -C ~/Projects/omarchy-sonderjysk-kagebord-theme status --short
+git -C ~/Projects/omarchy-south-jutland-coffee-table-theme diff
+git -C ~/Projects/omarchy-south-jutland-coffee-table-theme status --short
 ```
