@@ -6,11 +6,11 @@
 - **Live theme:** `~/.config/omarchy/themes/sonderjysk-kagebord`
 - **Publication repository:** `~/Projects/omarchy-sonderjysk-kagebord-theme`
 - **Active theme:** Sønderjysk Kagebord (`sonderjysk-kagebord`)
-- **Active/default wallpaper:** `backgrounds/0-sonderjysk-kagebord-main-winter.png`
+- **Default wallpaper:** `backgrounds/0-sonderjysk-kagebord-main-winter.png`
 - **Git branch:** `master`
 - **Portable-theme authority:** the validated live theme; reconciled into this repository on 2026-09-17.
 
-The active wallpaper is bundled with the theme. Applying the theme selects the numbered flagship first, and `omarchy theme bg next` can manually cycle the remaining nine.
+The default wallpaper is bundled with the theme. Applying the theme without preserving an existing selection chooses the numbered flagship first, and `omarchy theme bg next` can manually cycle the remaining nine.
 
 ## Current theme structure
 
@@ -128,9 +128,9 @@ There are no theme-specific terminal configs, keyboard-RGB settings, editor-exte
 
 Current wallpaper count: **10**.
 
-| Filename | Dimensions | File size | Format | Likely role/order | Currently active? |
+| Filename | Dimensions | File size | Format | Likely role/order | Selection behavior |
 |---|---:|---:|---|---|---|
-| `0-sonderjysk-kagebord-main-winter.png` | 1672 × 941 | 2,843,045 bytes (2.84 MB) | PNG, RGB | Flagship/default; `0-` sorts first | Yes |
+| `0-sonderjysk-kagebord-main-winter.png` | 1672 × 941 | 2,843,045 bytes (2.84 MB) | PNG, RGB | Flagship/default; `0-` sorts first | Default when the theme is applied without preserving an existing selection |
 | `1-sonderjysk-kagebord-winter-social.png` | 1672 × 941 | 2,900,372 bytes (2.90 MB) | PNG, RGB | Broader winter social gathering | Available through manual cycling |
 | `2-sonderjysk-kagebord-winter-evening.png` | 1672 × 941 | 2,668,660 bytes (2.67 MB) | PNG, RGB | Dark candlelit winter evening | Available through manual cycling |
 | `3-sonderjysk-kagebord-winter-fireplace.png` | 1672 × 941 | 2,758,904 bytes (2.76 MB) | PNG, RGB | Intimate fireplace-focused winter gathering | Available through manual cycling |
