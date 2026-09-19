@@ -308,7 +308,12 @@ The pre-eza portable files were reconciled byte-for-byte on 2026-09-17. The vali
 - [x] Pre-eza portable root reconciled; the eza source is linked into the validating live theme
 - [x] Git remote configured — `origin` uses the public GitHub repository
 - [x] Public GitHub repository created
+- [x] Official `omacom/omarchy-theme-registry` validator passed on 2026-09-19 with no errors
+- [x] GitHub discovery topic and descriptive catalog topics configured
+- [x] Optional `eza/theme.yml` retained and documented even though sparse marketplace installs omit it
 - [ ] Real GitHub install tested — no evidence of a remote install test
+
+The validator reports one non-blocking advisory: the ten original PNG backgrounds total 26.5 MB, slightly above its 25 MB recommendation. They remain far below the 50 MB per-image and 400 MB repository hard limits and are intentionally retained without lossy re-encoding.
 
 ## Quick commands
 

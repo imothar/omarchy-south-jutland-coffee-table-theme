@@ -55,6 +55,8 @@ The icon theme is `Yaru-wartybrown`.
 
 `eza/theme.yml` is the one manually maintained command-line application override. Its values come directly from `colors.toml`; Omarchy generates the other supported application themes from that palette.
 
+The eza component is optional and is not one of the files installed by the registry's sparse marketplace install. The core Omarchy theme does not depend on it. A local copy or the GitHub URL installation below retains `eza/theme.yml`, after which it can be activated separately as documented here.
+
 ## Unlock screen
 
 The theme includes a matching custom pixel-art unlock emblem: a blue-and-white porcelain coffee cup beside a layered Sønderjysk-style cake in candlelight, using the same warm pixel-art visual language as the wallpaper set.
@@ -182,4 +184,4 @@ Theme configuration, code-like files, and documentation are available under the 
 
 ## Development status
 
-This is a complete, locally validated Omarchy 4.0.1-1 theme published as `omarchy-south-jutland-coffee-table-theme`.
+This is a complete, locally validated Omarchy 4.0.1-1 theme published as `omarchy-south-jutland-coffee-table-theme`. It passes the official Omarchy community theme registry validator.
