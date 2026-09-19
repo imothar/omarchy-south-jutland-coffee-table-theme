@@ -5,10 +5,11 @@
 - **Omarchy:** 4.0.1-1
 - **Live theme:** `~/.config/omarchy/themes/south-jutland-coffee-table`
 - **Publication repository:** `~/Projects/omarchy-south-jutland-coffee-table-theme`
+- **Public GitHub repository:** <https://github.com/imothar/omarchy-south-jutland-coffee-table-theme>
 - **Active theme:** South Jutland Coffee Table (`south-jutland-coffee-table`)
 - **Default wallpaper:** `backgrounds/0-south-jutland-coffee-table-main-winter.png`
 - **Git branch:** `master`
-- **Portable-theme authority:** the validated live theme; reconciled into this repository on 2026-09-17.
+- **Portable-theme authority:** this repository. The validating system links the eza component back to this working copy so its managed source cannot drift.
 
 The default wallpaper is bundled with the theme. Applying the theme without preserving an existing selection chooses the numbered flagship first, and `omarchy theme bg next` can manually cycle the remaining nine.
 
@@ -18,6 +19,7 @@ Actual tracked publication tree:
 
 ```text
 .
+├── .gitattributes
 ├── .gitignore
 ├── LICENSE
 ├── PALETTE.md
@@ -34,6 +36,8 @@ Actual tracked publication tree:
 │   ├── 9-south-jutland-coffee-table-rainy-day-indoor.png
 │   └── 10-south-jutland-coffee-table-christmas.png
 ├── colors.toml
+├── eza/
+│   └── theme.yml                       Warm eza palette and folder icons
 ├── icons.theme
 ├── preview.png
 ├── preview-unlock.png
@@ -44,12 +48,14 @@ Actual tracked publication tree:
 
 | File | Purpose | Currently customized? | Safe to modify? |
 |---|---|---:|---|
+| `.gitattributes` | Normalizes text line endings and marks image artwork as binary. | Yes | Yes; keep binary asset rules aligned with supported artwork formats. |
 | `.gitignore` | Ignores local/editor artifacts in the publication repository. | Yes | Yes; keep it limited to non-theme artifacts. |
 | `LICENSE` | MIT license for the configuration and documentation. | Yes | Yes, only if the intended licensing changes. |
 | `PALETTE.md` | Human description of palette roles and inspiration. | Yes | Yes; update with palette changes. |
 | `README.md` | Installation, usage, wallpaper, and publishing guidance. | Yes | Yes; update when user-facing behavior changes. |
 | `backgrounds/` | Ten coordinated bundled wallpapers. Prefix `0-` gives the flagship first sort order. | Yes | Yes; preserve matching preview/documentation. |
 | `colors.toml` | The 26-key semantic palette. Omarchy derives app/theme configuration from it when the theme is applied. | Yes | Yes; this is the main editing surface. |
+| `eza/theme.yml` | eza long-listing colors and exact-name home-folder glyphs, derived from `colors.toml`. | Yes | Yes; validate against the installed eza schema and Nerd Font fallback. |
 | `icons.theme` | GNOME icon-theme name: `Yaru-wartybrown`. | Yes | Yes, provided that icon theme is installed. |
 | `preview.png` | Theme-picker/readme preview image. | Yes | Yes; replace when the visual identity or default wallpaper changes. |
 | `unlock.png` | Transparent custom Plymouth unlock emblem. | Yes | Yes; retain transparency and a layout-compatible size. |
@@ -66,12 +72,13 @@ This is a complete, deliberately minimal theme. It currently changes:
 - background, foreground, selection, muted, semantic, and bright semantic colors;
 - derived terminal ANSI palette: `color0..15` resolves from the semantic colors;
 - generated application colors (including terminal, shell, Hyprland, Btop, browser, editor, and other installed Omarchy template targets) when the theme is applied;
+- an explicit eza theme with warm filename/metadata hierarchy and semantic icons for `Documents`, `Downloads`, `go`, `Music`, `Pictures`, `Projects`, `Videos`, `Wallpapers`, and `Work`;
 - GNOME icon theme to `Yaru-wartybrown`;
 - ten bundled, numbered Sønderjysk kaffebord wallpapers;
 - a custom transparent Plymouth unlock emblem and generated unlock preview;
 - `preview.png`, README, palette documentation, license, and repository hygiene.
 
-There are no theme-specific terminal configs, keyboard-RGB settings, editor-extension descriptors, Lua overrides, or application-specific overrides in this project. The ten `shell.*.toml` files are intentional portable Quattro shell overrides. Omarchy generates its normal application configuration from `colors.toml` rather than requiring manually maintained application files here.
+There are no theme-specific terminal configs, keyboard-RGB settings, editor-extension descriptors, or Lua overrides in this project. `eza/theme.yml` is the sole application-specific override, and the ten `shell.*.toml` files are intentional portable Quattro shell overrides. Omarchy generates its other normal application configuration from `colors.toml`.
 
 ### Core colors
 
@@ -199,7 +206,7 @@ Inspected built-in themes: `everforest`, `catppuccin`, and `tokyo-night`.
 ### Advanced
 
 - Override Omarchy templates under `~/.config/omarchy/themed/*.tpl` to change how every theme generates a particular application's configuration. This is system-wide, not a property of this public theme, and creates an update-maintenance obligation.
-- Add retained app-specific color-only assets such as `btop.theme`, `chromium.theme`, or `helix.toml` where the generated configuration demonstrably needs improvement. These increase the maintenance surface and can make behavior less consistent across Omarchy releases.
+- Add further retained app-specific color-only assets such as `btop.theme`, `chromium.theme`, or `helix.toml` only where generated configuration demonstrably needs improvement. `eza/theme.yml` is the current justified exception. These assets increase the maintenance surface and can make behavior less consistent across Omarchy releases.
 - Add a precise shell override for a single shell section. It can improve a specific interaction, but explicit values no longer automatically follow later palette refinements.
 
 ### Not recommended
@@ -250,8 +257,9 @@ The confirmed ANSI mapping is: `color0` background, `color1` red, `color2` green
 2. `backgrounds/` — add or replace bundled, numbered wallpapers that fit the South Jutland Coffee Table identity.
 3. `preview.png` — refresh after a meaningful change to the showcased/default visual.
 4. `icons.theme` — change only for a verified installed icon theme.
-5. `README.md` — maintain install/use instructions and wallpaper provenance.
-6. `PALETTE.md` — maintain the human explanation of each palette decision.
+5. `eza/theme.yml` — keep listing roles and verified glyphs aligned with `colors.toml` and the installed eza schema.
+6. `README.md` — maintain install/use instructions and wallpaper provenance.
+7. `PALETTE.md` — maintain the human explanation of each palette decision.
 
 ## Files I should normally leave alone
 
@@ -276,18 +284,15 @@ Optionally test a compatible installed icon theme or keyboard RGB color only if 
 
 ## Git history summary
 
-| Commit | Message | High-level change |
-|---|---|---|
-| `a68aaaf` | `feat: add Sønderjysk Kagebord Omarchy theme` | Initial implementation: palette, icon selection, winter wallpaper, preview, README, palette guide, license, and `.gitignore`. |
-| `7bd0530` | `chore: prepare theme for publication` | README-only publication preparation: preview display, clearer sections, future GitHub example, usage/background instructions, and unpublished status. |
+The preserved local history contains nine commits from 2026-09-02 through 2026-09-18. It records the theme's initial implementation, completed wallpaper collection, unlock artwork, live-theme reconciliation, filename normalization, publication preparation, artwork licensing, and final rename from Sønderjysk Kagebord to South Jutland Coffee Table. The existing `v1.0.0` tag remains attached to the rename commit.
 
-`a68aaaf..7bd0530` contains only the README changes made by `7bd0530`. The subsequent wallpaper-collection commit adds the five final wallpapers, regenerated preview, and synchronized documentation.
+The commit containing this status adds the managed eza component and repository hygiene without rewriting that history. Use `git log --oneline --decorate` for the authoritative commit list.
 
 ## Live vs publication copy
 
 **Reconciled on 2026-09-17**
 
-The 30 portable files at the repository root match the validated live theme byte-for-byte. `THEME-STATUS.md` and `reconciliation-history/` are intentionally source-only and are excluded from the portable archive.
+The pre-eza portable files were reconciled byte-for-byte on 2026-09-17. The validating system intentionally links its live `eza/` component to this repository and activates the staged file through `~/.config/eza/theme.yml`; `THEME-STATUS.md` and `reconciliation-history/` remain source-only.
 
 ## Publication readiness
 
@@ -299,9 +304,10 @@ The 30 portable files at the repository root match the validated live theme byte
 - [x] README and palette documentation present
 - [x] License present
 - [x] No remote-install-prohibited files are tracked
-- [x] Portable root reconciled against the validated live theme
-- [ ] Git remote configured — no remotes are configured
-- [ ] GitHub repository created — not confirmed locally; README states it has not been published/uploaded
+- [x] eza 0.23.5 schema and Nerd Font glyph support validated
+- [x] Pre-eza portable root reconciled; the eza source is linked into the validating live theme
+- [x] Git remote configured — `origin` uses the public GitHub repository
+- [x] Public GitHub repository created
 - [ ] Real GitHub install tested — no evidence of a remote install test
 
 ## Quick commands

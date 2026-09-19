@@ -1,0 +1,280 @@
+# South Jutland Coffee Table for eza 0.23.5.
+# Colors are drawn directly from colors.toml. Metadata stays quiet against the
+# coffee background while names and semantic folder icons carry the hierarchy.
+
+filekinds:
+  normal:
+    foreground: "#F2E7D5"
+  directory:
+    foreground: "#E1B46D"
+    is_bold: true
+  symlink:
+    foreground: "#C98B8E"
+  pipe:
+    foreground: "#D2A45F"
+  block_device:
+    foreground: "#C98A52"
+    is_bold: false
+  char_device:
+    foreground: "#C98A52"
+    is_bold: false
+  socket:
+    foreground: "#C98B8E"
+    is_bold: false
+  special:
+    foreground: "#C98A52"
+  executable:
+    foreground: "#9AAA7A"
+    is_bold: true
+  mount_point:
+    foreground: "#E1B46D"
+    is_bold: true
+    is_underline: true
+
+perms:
+  user_read:
+    foreground: "#D6C5B2"
+    is_bold: false
+  user_write:
+    foreground: "#C98A52"
+    is_bold: false
+  user_execute_file:
+    foreground: "#9AAA7A"
+    is_bold: false
+    is_underline: false
+  user_execute_other:
+    foreground: "#9AAA7A"
+    is_bold: false
+  group_read:
+    foreground: "#8D7B6F"
+  group_write:
+    foreground: "#A96E73"
+  group_execute:
+    foreground: "#7F8C6B"
+  other_read:
+    foreground: "#8D7B6F"
+  other_write:
+    foreground: "#A96E73"
+  other_execute:
+    foreground: "#7F8C6B"
+  special_user_file:
+    foreground: "#C98B8E"
+  special_other:
+    foreground: "#C98B8E"
+  attribute:
+    foreground: "#8D7B6F"
+
+size:
+  major: &size_value
+    foreground: "#8D7B6F"
+    is_bold: false
+  minor: *size_value
+  number_byte: *size_value
+  number_kilo: *size_value
+  number_mega: *size_value
+  number_giga: *size_value
+  number_huge: *size_value
+  unit_byte: *size_value
+  unit_kilo: *size_value
+  unit_mega: *size_value
+  unit_giga: *size_value
+  unit_huge: *size_value
+
+users:
+  user_you:
+    foreground: "#C98A52"
+    is_bold: true
+  user_root:
+    foreground: "#C98B8E"
+    is_bold: true
+  user_other:
+    foreground: "#D6C5B2"
+  group_yours:
+    foreground: "#8D7B6F"
+    is_bold: false
+  group_other:
+    foreground: "#8D7B6F"
+  group_root:
+    foreground: "#A96E73"
+
+links:
+  normal:
+    foreground: "#8D7B6F"
+    is_bold: false
+  multi_link_file:
+    foreground: "#C98A52"
+    background: Default
+    is_bold: false
+
+git:
+  new:
+    foreground: "#9AAA7A"
+  modified:
+    foreground: "#D2A45F"
+  deleted:
+    foreground: "#C98B8E"
+  renamed:
+    foreground: "#C98A52"
+  typechange:
+    foreground: "#A96E73"
+  ignored:
+    foreground: "#8D7B6F"
+    is_dimmed: false
+  conflicted:
+    foreground: "#C98B8E"
+    is_bold: true
+
+git_repo:
+  branch_main:
+    foreground: "#9AAA7A"
+  branch_other:
+    foreground: "#D2A45F"
+  git_clean:
+    foreground: "#9AAA7A"
+  git_dirty:
+    foreground: "#C98A52"
+    is_bold: true
+
+security_context:
+  none:
+    foreground: "#8D7B6F"
+  selinux:
+    colon:
+      foreground: "#78645A"
+      is_dimmed: false
+    user:
+      foreground: "#C98A52"
+    role:
+      foreground: "#9AAA7A"
+    typ:
+      foreground: "#D2A45F"
+    range:
+      foreground: "#C98B8E"
+
+file_type:
+  image:
+    foreground: "#C98B8E"
+  video:
+    foreground: "#A96E73"
+    is_bold: false
+  music:
+    foreground: "#D2A45F"
+  lossless:
+    foreground: "#E1B46D"
+    is_bold: false
+  crypto:
+    foreground: "#9AAA7A"
+    is_bold: true
+  document:
+    foreground: "#D6C5B2"
+  compressed:
+    foreground: "#C98A52"
+  temp:
+    foreground: "#8D7B6F"
+    is_dimmed: false
+  compiled:
+    foreground: "#C98A52"
+  build:
+    foreground: "#E1B46D"
+    is_bold: false
+    is_underline: false
+  source:
+    foreground: "#D6C5B2"
+    is_bold: false
+
+punctuation:
+  foreground: "#78645A"
+  is_bold: false
+date:
+  foreground: "#8D7B6F"
+inode:
+  foreground: "#8D7B6F"
+blocks:
+  foreground: "#8D7B6F"
+header:
+  foreground: "#D6C5B2"
+  is_bold: false
+  is_underline: false
+octal:
+  foreground: "#A96E73"
+flags:
+  foreground: "#8D7B6F"
+symlink_path:
+  foreground: "#A96E73"
+control_char:
+  foreground: "#C98B8E"
+broken_symlink:
+  foreground: "#C98B8E"
+  is_bold: true
+broken_path_overlay:
+  foreground: "#C98B8E"
+  is_underline: true
+
+# Exact-name overrides use glyphs from eza's own icon table, except Work's
+# Font Awesome briefcase. All exact-name glyphs resolve through the configured
+# Liberation Mono fallback chain to JetBrainsMono Nerd Font on this system.
+filenames:
+  Documents:
+    filename:
+      foreground: "#E1B46D"
+      is_bold: true
+    icon:
+      glyph: "󰲂"
+      style: &folder_icon
+        foreground: "#D2A45F"
+  Downloads:
+    filename:
+      foreground: "#E1B46D"
+      is_bold: true
+    icon:
+      glyph: "󰇚"
+      style: *folder_icon
+  go:
+    filename:
+      foreground: "#E1B46D"
+      is_bold: true
+    icon:
+      glyph: ""
+      style: *folder_icon
+  Music:
+    filename:
+      foreground: "#E1B46D"
+      is_bold: true
+    icon:
+      glyph: "󱍙"
+      style: *folder_icon
+  Pictures:
+    filename:
+      foreground: "#E1B46D"
+      is_bold: true
+    icon:
+      glyph: "󰉏"
+      style: *folder_icon
+  Projects:
+    filename:
+      foreground: "#E1B46D"
+      is_bold: true
+    icon:
+      glyph: "󰣞"
+      style: *folder_icon
+  Videos:
+    filename:
+      foreground: "#E1B46D"
+      is_bold: true
+    icon:
+      glyph: ""
+      style: *folder_icon
+  Wallpapers:
+    filename:
+      foreground: "#E1B46D"
+      is_bold: true
+    icon:
+      glyph: ""
+      style: *folder_icon
+  Work:
+    filename:
+      foreground: "#E1B46D"
+      is_bold: true
+    icon:
+      glyph: ""
+      style: *folder_icon

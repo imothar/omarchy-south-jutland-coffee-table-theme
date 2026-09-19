@@ -1,7 +1,48 @@
+# OS metadata
 .DS_Store
+Thumbs.db
+Desktop.ini
+
+# Editor and merge artifacts
 *~
 *.bak
+*.orig
+*.rej
 *.tmp
 *.swp
+*.swo
 .idea/
 .vscode/
+
+# Local environment and secrets
+.env
+.env.*
+!.env.example
+.envrc
+.secrets*
+credentials*.json
+secrets*.json
+secrets*.toml
+secrets*.yml
+secrets*.yaml
+*.key
+*.p12
+*.pfx
+*.pem
+
+# Tool and runtime caches
+.cache/
+.direnv/
+.venv/
+__pycache__/
+*.py[cod]
+node_modules/
+*.log
+
+# Local build, export, and package artifacts
+build/
+dist/
+*.tar
+*.tar.gz
+*.tgz
+*.zip

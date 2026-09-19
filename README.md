@@ -47,12 +47,13 @@ The icon theme is `Yaru-wartybrown`.
 
 - `colors.toml` — canonical dark coffee/cocoa palette.
 - `icons.theme` — `Yaru-wartybrown` icon selection.
+- `eza/theme.yml` — warm long-listing colors and semantic home-folder icons, validated with eza 0.23.5.
 - `backgrounds/` — ten numbered pixel-art seasonal wallpapers.
 - `preview.png` and `preview-unlock.png` — existing theme previews.
 - `unlock.png` — matching transparent unlock emblem.
 - `shell.bar.toml`, `shell.controls.toml`, `shell.image-picker.toml`, `shell.launcher.toml`, `shell.lock.toml`, `shell.menu.toml`, `shell.notifications.toml`, `shell.polkit.toml`, `shell.popups.toml`, and `shell.tooltip.toml` — Quattro shell overrides.
 
-There are currently no manually maintained application-specific theme overrides. Omarchy generates supported application themes primarily from `colors.toml`.
+`eza/theme.yml` is the one manually maintained command-line application override. Its values come directly from `colors.toml`; Omarchy generates the other supported application themes from that palette.
 
 ## Unlock screen
 
@@ -74,13 +75,24 @@ Copy this directory to `~/.config/omarchy/themes/south-jutland-coffee-table`, th
 omarchy theme set south-jutland-coffee-table
 ```
 
+Activate the eza component after applying the theme. The stable current-theme path makes the override active only while an applied theme supplies `eza/theme.yml`:
+
+```bash
+mkdir -p ~/.config/eza
+ln -s ~/.local/state/omarchy/current/theme/eza/theme.yml ~/.config/eza/theme.yml
+```
+
+The folder glyphs need a Nerd Font-capable terminal font or fallback. The validating system keeps Alacritty on `Liberation Mono` and resolves these glyphs through its installed `JetBrainsMono Nerd Font` fallback; no terminal font change is required there.
+
+eza 0.23.5 does not expose a global directory-glyph field in `theme.yml`, so ordinary directories keep eza's built-in folder/open-folder glyphs and receive the same warm gold directory color.
+
 To reapply the theme without changing the currently selected wallpaper, use the supported Omarchy environment flag:
 
 ```bash
 OMARCHY_THEME_SKIP_BACKGROUND=1 omarchy theme set south-jutland-coffee-table
 ```
 
-### After GitHub publication
+### GitHub installation
 
 Install it from the publishing repository with:
 
@@ -89,7 +101,7 @@ omarchy theme install https://github.com/imothar/omarchy-south-jutland-coffee-ta
 omarchy theme set south-jutland-coffee-table
 ```
 
-The GitHub repository does not exist yet; this command is a future installation example only.
+Public source repository: <https://github.com/imothar/omarchy-south-jutland-coffee-table-theme>
 
 ## Usage
 
@@ -97,6 +109,20 @@ Apply the theme:
 
 ```bash
 omarchy theme set south-jutland-coffee-table
+```
+
+Test the eza integration in a new shell:
+
+```bash
+type ls
+ls ~
+eza -lha --group-directories-first --icons=always --color=always ~
+```
+
+To revert only the eza customization, remove the activation link; the managed source remains in the theme:
+
+```bash
+unlink ~/.config/eza/theme.yml
 ```
 
 Restore Everforest:
@@ -128,8 +154,11 @@ Plymouth is system-level configuration and is not included in this portable Omar
 ## Repository structure
 
 ```text
+.gitattributes                     Consistent text handling and binary artwork rules
+.gitignore                         Local secrets, caches, editor files, and generated packages
 colors.toml                         Omarchy palette
 icons.theme                         Icon theme selection
+eza/theme.yml                       eza colors and semantic folder icons
 backgrounds/                        Bundled wallpaper assets
 preview.png                         Theme preview derived from the bundled wallpaper
 unlock.png                          Transparent Plymouth unlock emblem
@@ -139,6 +168,12 @@ LICENSE                             MIT license for theme configuration
 ARTWORK-LICENSE.md                  CC0 1.0 Universal dedication for original artwork
 ```
 
+## Version control
+
+The repository tracks the complete portable theme and its documented source-only reconciliation archive. Local environment files, credentials, editor state, caches, and generated packages are excluded by `.gitignore`. The artwork files are stored directly in Git; the largest current file is well below GitHub's per-file limit, so Git LFS is not required.
+
+The public GitHub repository is configured as the `origin` remote: <https://github.com/imothar/omarchy-south-jutland-coffee-table-theme>.
+
 ## License
 
 Theme configuration, code-like files, and documentation are available under the MIT License in [LICENSE](LICENSE). The original AI-generated image artwork—including wallpapers, preview images, unlock artwork, and preserved original image variants—is available under the [CC0 1.0 Universal Public Domain Dedication](ARTWORK-LICENSE.md).
@@ -147,4 +182,4 @@ Theme configuration, code-like files, and documentation are available under the 
 
 ## Development status
 
-This is a complete, locally validated Omarchy 4.0.1-1 theme prepared for publication as `omarchy-south-jutland-coffee-table-theme`. It has not been published or uploaded.
+This is a complete, locally validated Omarchy 4.0.1-1 theme published as `omarchy-south-jutland-coffee-table-theme`.
