@@ -46,13 +46,13 @@ perms:
     foreground: "#9AAA7A"
     is_bold: false
   group_read:
-    foreground: "#8D7B6F"
+    foreground: "#AA9585"
   group_write:
     foreground: "#A96E73"
   group_execute:
     foreground: "#7F8C6B"
   other_read:
-    foreground: "#8D7B6F"
+    foreground: "#AA9585"
   other_write:
     foreground: "#A96E73"
   other_execute:
@@ -62,11 +62,11 @@ perms:
   special_other:
     foreground: "#C98B8E"
   attribute:
-    foreground: "#8D7B6F"
+    foreground: "#AA9585"
 
 size:
   major: &size_value
-    foreground: "#8D7B6F"
+    foreground: "#AA9585"
     is_bold: false
   minor: *size_value
   number_byte: *size_value
@@ -90,16 +90,16 @@ users:
   user_other:
     foreground: "#D6C5B2"
   group_yours:
-    foreground: "#8D7B6F"
+    foreground: "#AA9585"
     is_bold: false
   group_other:
-    foreground: "#8D7B6F"
+    foreground: "#AA9585"
   group_root:
     foreground: "#A96E73"
 
 links:
   normal:
-    foreground: "#8D7B6F"
+    foreground: "#AA9585"
     is_bold: false
   multi_link_file:
     foreground: "#C98A52"
@@ -118,7 +118,7 @@ git:
   typechange:
     foreground: "#A96E73"
   ignored:
-    foreground: "#8D7B6F"
+    foreground: "#AA9585"
     is_dimmed: false
   conflicted:
     foreground: "#C98B8E"
@@ -137,10 +137,10 @@ git_repo:
 
 security_context:
   none:
-    foreground: "#8D7B6F"
+    foreground: "#AA9585"
   selinux:
     colon:
-      foreground: "#78645A"
+      foreground: "#A18B7C"
       is_dimmed: false
     user:
       foreground: "#C98A52"
@@ -170,7 +170,7 @@ file_type:
   compressed:
     foreground: "#C98A52"
   temp:
-    foreground: "#8D7B6F"
+    foreground: "#AA9585"
     is_dimmed: false
   compiled:
     foreground: "#C98A52"
@@ -183,14 +183,14 @@ file_type:
     is_bold: false
 
 punctuation:
-  foreground: "#78645A"
+  foreground: "#A18B7C"
   is_bold: false
 date:
-  foreground: "#8D7B6F"
+  foreground: "#AA9585"
 inode:
-  foreground: "#8D7B6F"
+  foreground: "#AA9585"
 blocks:
-  foreground: "#8D7B6F"
+  foreground: "#AA9585"
 header:
   foreground: "#D6C5B2"
   is_bold: false
@@ -198,7 +198,7 @@ header:
 octal:
   foreground: "#A96E73"
 flags:
-  foreground: "#8D7B6F"
+  foreground: "#AA9585"
 symlink_path:
   foreground: "#A96E73"
 control_char:

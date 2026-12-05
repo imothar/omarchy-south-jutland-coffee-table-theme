@@ -1,6 +1,6 @@
-# Menu cards and list rows share the launcher material without extra chrome.
+# Menu cards, application search, and list rows share the coffee-glass surface.
 background                = "#140D0C"
-background-alpha          = 0.95
+background-alpha          = 0.96
 text                      = "#F2E7D5"
 border                    = "#6A3E2A"
 border-alpha              = 0.88
@@ -11,3 +11,6 @@ selected-background-alpha = 0.92
 selected-text             = "#FFF7EA"
 selected-border           = "#C98A52"
 selected-border-alpha     = 0.80
+
+# Fine outlines share the window rounding supplied by Hyprland.
+border-width = 1

@@ -1,6 +1,4 @@
-# Preserve wallpaper visibility in the picker while tightening its contrast.
-scrim                   = "#0E0908"
-scrim-alpha             = 0.55
+# Picker text and borders; Omarchy 4.6 draws no backdrop scrim here.
 text                    = "#F2E7D5"
 selected-border         = "#C98A52"
 selected-border-alpha   = 1.0

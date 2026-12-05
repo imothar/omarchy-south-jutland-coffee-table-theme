@@ -5,3 +5,6 @@ text             = "#F2E7D5"
 border           = "#6A3E2A"
 border-alpha     = 0.88
 countdown        = "#C98A52"
+
+# Fine outlines share the window rounding supplied by Hyprland.
+border-width = 1

@@ -2,11 +2,11 @@
 background       = "#140D0C"
 background-alpha = 0.88
 text             = "#F2E7D5"
-placeholder      = "#8D7B6F"
-text-error       = "#A53D3D"
+placeholder      = "#AA9585"
+text-error       = "#C66B63"
 border           = "#6A3E2A"
 border-active    = "#C98A52"
-border-error     = "#A53D3D"
+border-error     = "#C66B63"
 border-alpha     = 0.88
 selection        = "#C98A52"
 selection-alpha  = 0.48

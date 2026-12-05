@@ -1,28 +1,56 @@
 # South Jutland Coffee Table
 
-South Jutland Coffee Table is a warm dark Omarchy theme inspired by the traditional Sønderjysk kaffebord of Southern Jutland, Denmark — dark coffee, homemade cakes, baked pastry, white linen, whipped cream, berry preserves, wood, porcelain and the contrast between a cold Danish day outside and a warm coffee table indoors.
+A warm dark Omarchy theme inspired by the traditional Sønderjysk kaffebord of
+Southern Jutland, Denmark: dark coffee, homemade cakes, linen, porcelain, berry
+preserves, and the contrast between a cold Danish day and a warm table indoors.
 
-![South Jutland Coffee Table preview](preview.png)
+![South Jutland Coffee Table wallpaper preview](preview.png)
 
-## Preview
+The preview shows the flagship winter artwork, not a screenshot of the current
+desktop. The theme pairs espresso surfaces with linen text, caramel accents,
+and restrained berry alerts. The Polished refinements improve secondary-text
+contrast, give the bar a more opaque background, and use fine panel borders.
+See [PALETTE.md](PALETTE.md) for all palette values.
 
-The preview is derived from the flagship winter kaffebord wallpaper and represents the theme's intended warm interior/cold outdoor contrast.
+Validated with **Omarchy 4.6.0-1** and **eza 0.23.5** on 2026-12-05. See
+[THEME-STATUS.md](THEME-STATUS.md) for the checks and their limits.
 
-## Concept
+## Installation
 
-Deep espresso and chocolate surfaces frame warm linen text. Pastry caramel is the principal accent; berry red is deliberately restrained for alerts and emphasis. The result is traditional, warm and slightly nostalgic Southern Jutland—not a generic red-and-white Danish motif. See [PALETTE.md](PALETTE.md) for the complete semantic palette.
+For a new installation from GitHub:
 
-## Visual direction
+```bash
+omarchy theme install https://github.com/imothar/omarchy-south-jutland-coffee-table-theme
+```
 
-South Jutland Coffee Table is inspired by the Sønderjysk kaffebord: warm coffee and cocoa surfaces, caramel accents, linen foregrounds, and pixel-art seasonal wallpapers. Shell surfaces are deliberately restrained and lightly glass-like, so the wallpaper provides the decorative character without compromising readability.
+This clones and applies the theme. A second `theme set` is unnecessary and can
+advance its wallpaper. On Omarchy 4.6, `theme install` replaces an existing
+installation of the same name; keep local edits before using it again.
 
-## Palette
+For an existing clean Git installation, update it without replacing the folder:
 
-The core palette pairs espresso and chocolate backgrounds with linen foregrounds, caramel/pastry gold accents, restrained berry red, and muted sage, porcelain and warm-brown supporting tones.
+```bash
+git -C ~/.config/omarchy/themes/south-jutland-coffee-table pull --ff-only
+OMARCHY_THEME_SKIP_BACKGROUND=1 omarchy theme set south-jutland-coffee-table
+```
+
+For a local installation, copy this repository to
+`~/.config/omarchy/themes/south-jutland-coffee-table`, then apply it:
+
+```bash
+omarchy theme set south-jutland-coffee-table
+```
+
+The published install name remains `south-jutland-coffee-table`; the Polished
+refinements are now part of that theme, rather than a separate published variant.
 
 ## Wallpapers
 
-The theme contains ten coordinated, numbered wallpapers in the same detailed retro pixel-art visual universe. The flagship remains first in sort order and is the default when the theme is applied.
+Ten pixel-art seasonal wallpapers are bundled. On first application, without a
+remembered or personal wallpaper, the winter flagship sorts first. Switching
+back to the theme restores its remembered wallpaper. Applying the already active
+theme again advances to the next wallpaper unless `OMARCHY_THEME_SKIP_BACKGROUND=1`
+is set. Ordering is lexical, so `10-...` follows `1-...` during cycling.
 
 | # | Wallpaper | Description |
 |---:|---|---|
@@ -39,103 +67,7 @@ The theme contains ten coordinated, numbered wallpapers in the same detailed ret
 
 All included wallpapers are locally supplied AI-generated originals created specifically for this theme. They are intended for inclusion with the theme and are not presented as historical artworks or photographs.
 
-## Icons
-
-The icon theme is `Yaru-wartybrown`.
-
-## Included Omarchy theme components
-
-- `colors.toml` — canonical dark coffee/cocoa palette.
-- `icons.theme` — `Yaru-wartybrown` icon selection.
-- `eza/theme.yml` — warm long-listing colors and semantic home-folder icons, validated with eza 0.23.5.
-- `backgrounds/` — ten numbered pixel-art seasonal wallpapers.
-- `preview.png` and `preview-unlock.png` — existing theme previews.
-- `unlock.png` — matching transparent unlock emblem.
-- `shell.bar.toml`, `shell.controls.toml`, `shell.image-picker.toml`, `shell.launcher.toml`, `shell.lock.toml`, `shell.menu.toml`, `shell.notifications.toml`, `shell.polkit.toml`, `shell.popups.toml`, and `shell.tooltip.toml` — Quattro shell overrides.
-
-`eza/theme.yml` is the one manually maintained command-line application override. Its values come directly from `colors.toml`; Omarchy generates the other supported application themes from that palette.
-
-The eza component is optional and is not one of the files installed by the registry's sparse marketplace install. The core Omarchy theme does not depend on it. A local copy or the GitHub URL installation below retains `eza/theme.yml`, after which it can be activated separately as documented here.
-
-## Unlock screen
-
-The theme includes a matching custom pixel-art unlock emblem: a blue-and-white porcelain coffee cup beside a layered Sønderjysk-style cake in candlelight, using the same warm pixel-art visual language as the wallpaper set.
-
-`unlock.png` is the transparent Plymouth emblem, and `preview-unlock.png` is its generated Omarchy preview. Select it with the verified current Omarchy command:
-
-```bash
-omarchy plymouth set by theme south-jutland-coffee-table
-```
-
-## Installation
-
-### Local installation
-
-Copy this directory to `~/.config/omarchy/themes/south-jutland-coffee-table`, then apply it:
-
-```bash
-omarchy theme set south-jutland-coffee-table
-```
-
-Activate the eza component after applying the theme. The stable current-theme path makes the override active only while an applied theme supplies `eza/theme.yml`:
-
-```bash
-mkdir -p ~/.config/eza
-ln -s ~/.local/state/omarchy/current/theme/eza/theme.yml ~/.config/eza/theme.yml
-```
-
-The folder glyphs need a Nerd Font-capable terminal font or fallback. The validating system keeps Alacritty on `Liberation Mono` and resolves these glyphs through its installed `JetBrainsMono Nerd Font` fallback; no terminal font change is required there.
-
-eza 0.23.5 does not expose a global directory-glyph field in `theme.yml`, so ordinary directories keep eza's built-in folder/open-folder glyphs and receive the same warm gold directory color.
-
-To reapply the theme without changing the currently selected wallpaper, use the supported Omarchy environment flag:
-
-```bash
-OMARCHY_THEME_SKIP_BACKGROUND=1 omarchy theme set south-jutland-coffee-table
-```
-
-### GitHub installation
-
-Install it from the publishing repository with:
-
-```bash
-omarchy theme install https://github.com/imothar/omarchy-south-jutland-coffee-table-theme
-omarchy theme set south-jutland-coffee-table
-```
-
-Public source repository: <https://github.com/imothar/omarchy-south-jutland-coffee-table-theme>
-
-## Usage
-
-Apply the theme:
-
-```bash
-omarchy theme set south-jutland-coffee-table
-```
-
-Test the eza integration in a new shell:
-
-```bash
-type ls
-ls ~
-eza -lha --group-directories-first --icons=always --color=always ~
-```
-
-To revert only the eza customization, remove the activation link; the managed source remains in the theme:
-
-```bash
-unlink ~/.config/eza/theme.yml
-```
-
-Restore Everforest:
-
-```bash
-omarchy theme set everforest
-```
-
-## Background switching
-
-Open Omarchy's standard wallpaper selector, check the active wallpaper, or cycle bundled wallpapers manually:
+Open the wallpaper selector, inspect the current wallpaper, or cycle manually:
 
 ```bash
 omarchy background
@@ -143,45 +75,89 @@ omarchy theme bg current
 omarchy theme bg next
 ```
 
-The selector and `omarchy theme bg next` discover all supported images in `backgrounds/`. Use `omarchy theme bg next` only to cycle manually through the ten bundled wallpapers; the theme does not enable automatic wallpaper rotation.
+The theme enables no timed wallpaper rotation. Personal wallpapers can go in
+`~/.config/omarchy/backgrounds/south-jutland-coffee-table/`.
 
-Personal, non-repository wallpapers can be placed in `~/.config/omarchy/backgrounds/south-jutland-coffee-table/`.
+## Optional eza customization
 
-## Optional companion configuration
+`eza/theme.yml` uses the theme palette for listing colors and named home-folder
+icons. Git URL and local installs include it. Registry sparse installs may omit
+this optional directory; the core theme does not depend on it.
 
-This portable Omarchy theme does not install the complete desktop customization by itself. The finished desktop on the validating system also uses separate companion configuration for Hyprland look-and-feel, top-bar layout, Alacritty, Oh My Posh, the preferred terminal, and the system-level Plymouth theme. These are intentionally kept outside this theme so they can be reviewed and restored independently on another machine.
+After applying the theme, activate eza with:
 
-Plymouth is system-level configuration and is not included in this portable Omarchy theme package.
-
-## Repository structure
-
-```text
-.gitattributes                     Consistent text handling and binary artwork rules
-.gitignore                         Local secrets, caches, editor files, and generated packages
-colors.toml                         Omarchy palette
-icons.theme                         Icon theme selection
-eza/theme.yml                       eza colors and semantic folder icons
-backgrounds/                        Bundled wallpaper assets
-preview.png                         Theme preview derived from the bundled wallpaper
-unlock.png                          Transparent Plymouth unlock emblem
-preview-unlock.png                  Generated Plymouth unlock-screen preview
-PALETTE.md                          Palette roles and inspiration
-LICENSE                             MIT license for theme configuration
-ARTWORK-LICENSE.md                  CC0 1.0 Universal dedication for original artwork
+```bash
+mkdir -p ~/.config/eza
+ln -s ~/.local/state/omarchy/current/theme/eza/theme.yml ~/.config/eza/theme.yml
 ```
 
-## Version control
+If `theme.yml` already exists, inspect it and preserve any custom configuration
+before replacing it. An existing link to the same current-theme path needs no
+change. The link follows the active theme's eza file; themes without one use
+eza's defaults. The glyphs require a Nerd Font or a suitable font fallback.
 
-The repository tracks the complete portable theme and its documented source-only reconciliation archive. Local environment files, credentials, editor state, caches, and generated packages are excluded by `.gitignore`. The artwork files are stored directly in Git; the largest current file is well below GitHub's per-file limit, so Git LFS is not required.
+Test the customization:
 
-The public GitHub repository is configured as the `origin` remote: <https://github.com/imothar/omarchy-south-jutland-coffee-table-theme>.
+```bash
+eza -lha --group-directories-first --icons=always --color=always ~
+```
+
+To remove this activation link:
+
+```bash
+unlink ~/.config/eza/theme.yml
+```
+
+The eza file is maintained explicitly; when changing `colors.toml`, update its
+matching values too. Ordinary directories retain eza's built-in folder glyphs.
+
+## Icons and boot/login screens
+
+Omarchy 4.6 uses Adwaita icons for GTK/Qt apps. Launcher and dock icon sets are
+selected independently of the theme; generated sets take their colors from the
+palette. To inspect or optionally select Papercraft:
+
+```bash
+omarchy icons current
+omarchy icons set papercraft
+```
+
+The old `icons.theme` Yaru selection is archived and is not part of this theme's
+current behavior. See [Omarchy's icon documentation](https://github.com/omacom/omarchy/blob/quattro/docs/theming.md#app-icons).
+
+Boot splash and login colors follow the theme palette through Omarchy. The old
+`omarchy plymouth` commands and custom `unlock.png` mechanism are no longer
+available in 4.6. The coffee-cup emblem and its preview are preserved in
+[the pre-4.6 archive](reconciliation-history/2026-12-05/README.md).
+The desktop lock input is still styled by `shell.lock.toml`.
+
+## Theme contents
+
+| Path | Purpose |
+|---|---|
+| `colors.toml` | Canonical 26-key dark palette; Omarchy generates supported app themes from it |
+| `shell.*.toml` | Nine overrides: bar, controls, image picker, lock, menu, notifications, polkit, popups, tooltip |
+| `eza/theme.yml` | Optional listing colors and folder icons |
+| `backgrounds/` | Ten seasonal wallpapers |
+| `preview.png` | Wallpaper preview for the theme picker and README |
+| `PALETTE.md` | Palette roles and values |
+| `THEME-STATUS.md` | Compatibility checks and maintenance notes |
+| `reconciliation-history/` | Historical documentation, settings, and artwork |
+
+The menu override also styles application search. The image picker uses text
+and border tokens; it no longer reads a backdrop scrim. No terminal configs,
+Lua overrides, or editor-extension descriptors are supplied at the theme root.
+
+Bar layout, window layout, terminal selection, fonts, and shell prompts remain
+separate desktop preferences. A Git URL install clones the entire repository,
+including the historical archive, but the nested archive files are not active
+theme components.
 
 ## License
 
-Theme configuration, code-like files, and documentation are available under the MIT License in [LICENSE](LICENSE). The original AI-generated image artwork—including wallpapers, preview images, unlock artwork, and preserved original image variants—is available under the [CC0 1.0 Universal Public Domain Dedication](ARTWORK-LICENSE.md).
+Theme configuration and documentation use the MIT License in [LICENSE](LICENSE).
+The original AI-generated artwork, including archived unlock assets, is dedicated
+under [CC0 1.0 Universal](ARTWORK-LICENSE.md). The artwork files are stored directly
+in Git; Git LFS is not required.
 
-`Yaru-wartybrown` is referenced by name as the selected icon theme; its assets are not bundled in this repository.
-
-## Development status
-
-This is a complete, locally validated Omarchy 4.0.1-1 theme published as `omarchy-south-jutland-coffee-table-theme`. It passes the official Omarchy community theme registry validator.
+Source: <https://github.com/imothar/omarchy-south-jutland-coffee-table-theme>

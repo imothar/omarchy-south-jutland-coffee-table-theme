@@ -1,6 +1,9 @@
 # Shared flyouts and OSD cards: dark enough to read over every wallpaper.
 background       = "#140D0C"
-background-alpha = 0.93
+background-alpha = 0.96
 text             = "#F2E7D5"
 border           = "#6A3E2A"
 border-alpha     = 0.84
+
+# Fine outlines share the window rounding supplied by Hyprland.
+border-width = 1
