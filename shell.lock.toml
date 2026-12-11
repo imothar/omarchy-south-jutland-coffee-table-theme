@@ -1,10 +1,9 @@
-# Only the lock input card is themed; the existing emblem/artwork is untouched.
+# Desktop lock input colors and authentication states.
 background       = "#140D0C"
 background-alpha = 0.88
 text             = "#F2E7D5"
 placeholder      = "#AA9585"
 text-error       = "#C66B63"
-border           = "#6A3E2A"
 border-active    = "#C98A52"
 border-error     = "#C66B63"
 border-alpha     = 0.88
